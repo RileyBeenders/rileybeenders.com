@@ -70,7 +70,23 @@ const stats = {
 const about = JSON.parse(readFileSync(ABOUT, "utf8"));
 const timeline = about.feature?.timeline ?? [];
 const withHash = timeline.filter((t) => t.hash);
-const lastHash = withHash.length ? withHash[withHash.length - 1].hash : null;
+// A hash only anchors the "commits since" range if it is in HEAD's history. A
+// rewritten history leaves the timeline naming commits a fresh clone does not
+// have, and `git log <hash>..HEAD` then dies; skip those and say so instead.
+const reachable = (hash) => {
+  try {
+    execFileSync("git", ["merge-base", "--is-ancestor", hash, "HEAD"], { cwd: ROOT, stdio: "ignore" });
+    return true;
+  } catch {
+    return false;
+  }
+};
+const unreachable = withHash.filter((t) => !reachable(t.hash));
+const anchored = withHash.filter((t) => !unreachable.includes(t));
+const lastHash = anchored.length ? anchored[anchored.length - 1].hash : null;
+if (unreachable.length) {
+  console.error(`warning: ${unreachable.length} timeline hash(es) are not in HEAD's history and were skipped: ${unreachable.map((t) => t.hash).join(", ")}`);
+}
 const present = timeline.find((t) => t.era === "present");
 
 function commitsSince(hash) {
