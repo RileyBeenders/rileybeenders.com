@@ -98,6 +98,10 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          # The dispatch job above starts this run as the github-actions bot, and the
+          # action refuses bot-started runs unless the bot is named here. Only that one
+          # bot: never "*", which would let any App on this public repo start a run.
+          allowed_bots: "github-actions"
           prompt: |
             You are running unattended in GitHub Actions on the main branch of this repository.
             ${{ inputs.after && format('A push just landed: head {0}, covering {1}..{0}.', inputs.after, inputs.before) || 'This run was started by hand from the Actions tab.' }}
