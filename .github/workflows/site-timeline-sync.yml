@@ -139,6 +139,7 @@ jobs:
       - name: Commit and push what changed
         env:
           HEAD_SHA: ${{ inputs.after || github.sha }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git add data/site/about-site.json ".obsidian/rileybeenders.com Notes"
           if git diff --cached --quiet; then
@@ -154,7 +155,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "$subject" -m "Unattended site-timeline-sync run (.github/workflows/site-timeline-sync.yml)."
-          git push origin HEAD:main
+          # claude-code-action clears the credentials actions/checkout stored, so
+          # `git push origin` has nothing to authenticate with; push with the
+          # job's own token instead. A GITHUB_TOKEN push never fires `push`.
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
           {
             echo "### $subject"
             echo
