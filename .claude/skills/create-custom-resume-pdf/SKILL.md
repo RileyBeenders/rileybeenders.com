@@ -70,7 +70,7 @@ Do not ask again for a value already supplied in the invocation. Do not begin re
 
    `<ID>-RileyBeenders-<Job_Title>.pdf`
 
-   - `<ID>` is the three-digit application number that prefixes the posting PDF in `2.JobsApplliedTo/` (`022_Sr Controls Engineer at DISNEY.pdf` → `022`). If the posting has no prefix, ask Riley for the ID (suggest the next unused number in the `README.md` tracker table); never guess one.
+   - `<ID>` is the three-digit application number that prefixes the posting PDF in `2.JobsApplliedTo/` (`022_Sr Controls Engineer at DISNEY.pdf` → `022`). If the posting has no prefix, ask Riley for the ID (suggest the next unused number in the `README_APPLICATION_STATUS.md` tracker table); never guess one.
    - `<Job_Title>` is the job title exactly as the posting states it, with spaces replaced by underscores and characters invalid in a filename (`\ / : * ? " < > |`, commas, ampersands) removed. No company name: the ID already ties the file to its posting.
    - Examples: `022-RileyBeenders-Sr_Controls_Engineer.pdf`, `024-RileyBeenders-Senior_Systems_Engineer.pdf`.
 
@@ -117,4 +117,4 @@ Expected result:
 
 ## Where the output is tracked
 
-The delivered file is written straight into `1.ApplicationsUsed/` (step 7), so there is nothing to copy. The row in the `README.md` / `data/more-info/gantt.md` tracker table plus the matching vault page in `.obsidian/rileybeenders.com Notes/06 Job Search Tracking/Applications/` are updated — that bookkeeping is the `vault-sync` procedure's job (`.claude/skills/vault-sync/SKILL.md`).
+The delivered file is written straight into `1.ApplicationsUsed/` (step 7), so there is nothing to copy. The row in the `README_APPLICATION_STATUS.md` / `data/more-info/gantt.md` tracker table plus the matching vault page in `.obsidian/rileybeenders.com Notes/06 Job Search Tracking/Applications/` are updated — that bookkeeping is the `vault-sync` procedure's job (`.claude/skills/vault-sync/SKILL.md`).

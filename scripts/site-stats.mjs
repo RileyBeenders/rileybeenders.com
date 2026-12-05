@@ -49,7 +49,7 @@ function countNotes(dir) {
 const vaultDir = path.join(ROOT, ".obsidian/rileybeenders.com Notes");
 const vaultNotes = existsSync(vaultDir) ? countNotes(vaultDir) : 0;
 
-const readme = readFileSync(path.join(ROOT, "README.md"), "utf8");
+const readme = readFileSync(path.join(ROOT, "README_APPLICATION_STATUS.md"), "utf8");
 const applications = (readme.match(/^\s*section \d{3}\s*$/gm) ?? []).length;
 
 const projects = JSON.parse(readFileSync(path.join(ROOT, "data/projects/projects.json"), "utf8"));

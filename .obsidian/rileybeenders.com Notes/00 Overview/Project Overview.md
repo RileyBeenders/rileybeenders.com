@@ -60,7 +60,7 @@ The repo also functions as the owner's personal job-search tracker:
 
 - `2.JobsApplliedTo/` holds the original job postings.
 - `1.ApplicationsUsed/` and `output/pdf/` hold the tailored resumes and cover letters actually submitted (since 2026-11-07, an interactive HTML resume beside each PDF).
-- `README.md` and `data/more-info/gantt.md` track application status on a Gantt chart and table.
+- `README_APPLICATION_STATUS.md` and `data/more-info/gantt.md` track application status on a Gantt chart and table.
 
 Dedicated agent procedures (`create-custom-resume-pdf` / `create-custom-resume-html`, see [[Repository Agent Skills]]) generate those tailored files from live site data plus a job posting.
 

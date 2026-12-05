@@ -27,7 +27,7 @@ The chart and table themselves come from `gantt.md`, not this file.
 - 26 copied from the Workday portal's Inactive list on 2026-09-24. Workday doesn't record company or location, so these read `The Walt Disney Company` with a blank location (shown as `—`).
 - 4 internship applications from 2021–2022 (Brassring requisitions ending in `BR`), added on 2026-11-07 from Gmail (see [[Past Disney Applications]]). These carry their real business unit and city.
 
-Every entry is `Handmade Resume` and 🔴. Only the tracker table reads it, merged with the `gantt.md` rows by `lib/applications.ts` (see [[GanttChart JobsTable and gantt.ts]]). `README.md` and `gantt.md` are unaffected. It is not in the Studio, so edit it by hand.
+Every entry is `Handmade Resume` and 🔴. Only the tracker table reads it, merged with the `gantt.md` rows by `lib/applications.ts` (see [[GanttChart JobsTable and gantt.ts]]). `README_APPLICATION_STATUS.md` and `gantt.md` are unaffected. It is not in the Studio, so edit it by hand.
 
 ## `data/more-info/gantt.md`: hand-authored, not JSON
 
@@ -42,9 +42,9 @@ A markdown file combining three things in one document:
 
 `lib/catalog.ts` reads it with `readFileSync(path.join(process.cwd(), "data/more-info/gantt.md"), "utf8")` (not as a module import), only while a tracker switch is on, and splits it with `lib/gantt.ts`'s `parseGanttFile()` into `{ chart, columns, rows }`. The result is handed through the site entry's `tracker` to [[GanttChart JobsTable and gantt.ts|GanttChart and JobsTable]] inside `ProjectBody`. Because `/projects/[id]` is statically generated, the file is read at build time.
 
-### Duplicated in `README.md`
+### Duplicated in `README_APPLICATION_STATUS.md`
 
-`README.md` contains **its own copy** of the same Gantt chart and tracker table (see [[Job Application Tracker]]). They are two independently hand-maintained documents describing the same job-search state, with no code-level link, so they drift if only one is edited. As of Nov 7, 2026 the two copies (key, chart and table) are identical.
+`README_APPLICATION_STATUS.md` contains **its own copy** of the same Gantt chart and tracker table (see [[Job Application Tracker]]); until 2026-12-04 that copy lived in `README.md`. They are two independently hand-maintained documents describing the same job-search state, with no code-level link, so they drift if only one is edited. As of Nov 7, 2026 the two copies (key, chart and table) are identical.
 
 That day:
 

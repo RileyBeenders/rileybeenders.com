@@ -22,9 +22,9 @@ Every tracked application also has its own note under `06 Job Search Tracking/Ap
 
 ## The tracker table (duplicated in two places)
 
-Both `README.md` and `data/more-info/gantt.md` contain a Status Key, a Gantt chart, and a markdown table with columns `ID | Job Title | Company | Location (Goal) | Date Submitted | Resume Used | Status | Job ID` (`Status` is just the 🟢/🟠/🔴 circle; `Job ID` is the posting's own number or `N/A`). **These are two independently hand-maintained copies of the same information** — see [[More Info and Gantt Data]] for why that matters, and the **Sync Charts** procedure in [[Repository Agent Skills]] for reconciling them.
+Both `README_APPLICATION_STATUS.md` (split out of `README.md` on 2026-12-04) and `data/more-info/gantt.md` contain a Status Key, a Gantt chart, and a markdown table with columns `ID | Job Title | Company | Location (Goal) | Date Submitted | Resume Used | Status | Job ID` (`Status` is just the 🟢/🟠/🔴 circle; `Job ID` is the posting's own number or `N/A`). **These are two independently hand-maintained copies of the same information** — see [[More Info and Gantt Data]] for why that matters, and the **Sync Charts** procedure in [[Repository Agent Skills]] for reconciling them.
 
-### Current applications (29, as of README.md)
+### Current applications (29, as of README_APPLICATION_STATUS.md)
 
 | ID                                                                               | Company                             | Role                                                           | Status                                                      |
 | -------------------------------------------------------------------------------- | ----------------------------------- | -------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -60,7 +60,7 @@ Both `README.md` and `data/more-info/gantt.md` contain a Status Key, a Gantt cha
 
 ### Before the tracker
 
-The 29 inactive applications in Disney's Workday portal, 26 of them from before this site, are listed separately in [[Past Disney Applications]] (and in `README.md` under `## Past Disney Applications`). That note also covers the Ride Control System Security Engineer - OT role (10119309), which reached the final round.
+The 29 inactive applications in Disney's Workday portal, 26 of them from before this site, are listed separately in [[Past Disney Applications]] (and in `README_APPLICATION_STATUS.md` under `## Past Disney Applications`). That note also covers the Ride Control System Security Engineer - OT role (10119309), which reached the final round.
 
 ## The `create-custom-resume-pdf` generation workflow
 

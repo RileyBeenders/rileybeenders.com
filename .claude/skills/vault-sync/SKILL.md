@@ -1,6 +1,6 @@
 ---
 name: vault-sync
-description: Keep the Obsidian documentation vault at .obsidian/rileybeenders.com Notes/ in sync with the site whenever repo code, data, or config changes, in the same session. Use after any change under app/, components/, data/, lib/, types/, ResumeBuilder/, assets/, public/, design/, README.md, config files, or .claude/skills/, and whenever asked to "sync the vault".
+description: Keep the Obsidian documentation vault at .obsidian/rileybeenders.com Notes/ in sync with the site whenever repo code, data, or config changes, in the same session. Use after any change under app/, components/, data/, lib/, types/, ResumeBuilder/, assets/, public/, design/, README.md, README_APPLICATION_STATUS.md, config files, or .claude/skills/, and whenever asked to "sync the vault".
 ---
 
 # Vault Sync (Documentation)
@@ -17,7 +17,7 @@ The vault was fully re-synced on the `design/UI_Refresh` branch after the **Blue
 
 ## When this applies
 
-Any change under: `app/`, `components/`, `data/`, `lib/`, `types/`, `ResumeBuilder/`, `scripts/`, `studio/`, `assets/`, `public/`, `design/`, `.env.example`, `README.md`, `README_TODO.md`, `package.json`, `next.config.mjs`, `tsconfig.json`, `PRODUCT.md`, `DESIGN.md`, `.impeccable/`, `CLAUDE.md`, or `.claude/skills/` itself. Changes confined to `2.JobsApplliedTo/`, `1.ApplicationsUsed/`, `output/`, `references/`, or `tmp/` only need a vault update if they add/remove a tracked job application (update `06 Job Search Tracking/Job Application Tracker.md` and see **Job application detail pages** below) — routine PDF file drops don't.
+Any change under: `app/`, `components/`, `data/`, `lib/`, `types/`, `ResumeBuilder/`, `scripts/`, `studio/`, `assets/`, `public/`, `design/`, `.env.example`, `README.md`, `README_APPLICATION_STATUS.md`, `README_TODO.md`, `package.json`, `next.config.mjs`, `tsconfig.json`, `PRODUCT.md`, `DESIGN.md`, `.impeccable/`, `CLAUDE.md`, or `.claude/skills/` itself. Changes confined to `2.JobsApplliedTo/`, `1.ApplicationsUsed/`, `output/`, `references/`, or `tmp/` only need a vault update if they add/remove a tracked job application (update `06 Job Search Tracking/Job Application Tracker.md` and see **Job application detail pages** below) — routine PDF file drops don't.
 
 Also applies whenever `data/home/skills.json`, `data/home/experience.json`, `data/home/education.json`, or `data/projects/projects.json` changes for any reason (not just from a site-code task) — every open job application's detail page has a **Now** comparison that must reflect current skills/experience, so a content-only edit to those files still triggers a vault update. See **Job application detail pages** below.
 
@@ -43,7 +43,7 @@ Paths below are the current tree (`design/UI_Refresh`, Glass Tile; it merges to 
 | `DESIGN.md` (repo root), `.impeccable/design.json`, `.impeccable/surfaces/**` | `05 Styling and Design/Design System (Glass Tile).md` (it states that the root file is the machine-readable spec and summarizes its named rules) and `08 Agents and Automation/Impeccable Design Workflow.md` |
 | A change that replaces the design system or the page architecture (a new stylesheet, nav, or route set) | A new dated note in `09 Design History/` beside `Blueprint Press (2026-08 to 2026-11).md`, `Blue Sheet (2026-11-08, one day).md` and `Glass Tile (2026-11 redesign).md`, written as history before the current-state notes are rewritten, plus the `Home.md` intro and Design History section |
 | `PRODUCT.md`, `.impeccable/critique/**`, `.impeccable/config.json`, `.claude/skills/impeccable/**` | `08 Agents and Automation/Impeccable Design Workflow.md` (product truth summary, the standing interview outcomes, the critique history), plus the `.agents` note's skill list if the skill folder itself changes |
-| `2.JobsApplliedTo/`, `1.ApplicationsUsed/`, `output/pdf/`, `references/`, README tracker table, `data/more-info/gantt.md` tracker table | `06 Job Search Tracking/Job Application Tracker.md`, plus a new page under `06 Job Search Tracking/Applications/` for any new application ID — see **Job application detail pages** below |
+| `2.JobsApplliedTo/`, `1.ApplicationsUsed/`, `output/pdf/`, `references/`, `README_APPLICATION_STATUS.md` tracker table, `data/more-info/gantt.md` tracker table | `06 Job Search Tracking/Job Application Tracker.md`, plus a new page under `06 Job Search Tracking/Applications/` for any new application ID — see **Job application detail pages** below |
 | `data/home/skills.json`, `data/home/experience.json`, `data/home/education.json`, `data/projects/projects.json` | Every existing note in `06 Job Search Tracking/Applications/` — refresh each one's **Now** section — see **Job application detail pages** below |
 | `package.json`, `next.config.mjs`, `tsconfig.json`, `.gitignore`, `.env.example`, `scripts/**` (as tooling) | `07 Build Tooling and Config/Build Tooling and Config.md` |
 | `assets/fonts/**` | Build-time font source for the Satori-rendered OG image / apple icon. Covered by `02 Components/Site Nav and Mark.md` and the styling note; the site's own web fonts load via `next/font` in `app/(site)/layout.tsx`. |
@@ -61,7 +61,7 @@ Paths below are the current tree (`design/UI_Refresh`, Glass Tile; it merges to 
 
 ## Job application detail pages
 
-Every job application tracked in `README.md` / `data/more-info/gantt.md` (IDs `001`, `002`, ...) has its own note in `06 Job Search Tracking/Applications/`, named `<ID> <Company> - <Short Role>.md`. Each one follows this exact section order — don't reorder or drop sections, and don't add new ones beyond what's below plus the standard frontmatter and `## Related` footer:
+Every job application tracked in `README_APPLICATION_STATUS.md` / `data/more-info/gantt.md` (IDs `001`, `002`, ...) has its own note in `06 Job Search Tracking/Applications/`, named `<ID> <Company> - <Short Role>.md`. Each one follows this exact section order — don't reorder or drop sections, and don't add new ones beyond what's below plus the standard frontmatter and `## Related` footer:
 
 ```
 # <Role> — <Company>
@@ -100,11 +100,11 @@ Every job application tracked in `README.md` / `data/more-info/gantt.md` (IDs `0
 - Resume used: `1.ApplicationsUsed/<file>.pdf`
 ```
 
-Frontmatter property keys are always capitalized: `Tags: [job-application]`, `Company`, `Role`, `JobID`, `Date Applied`, `Status` (mirror the emoji-coded status from the README/gantt tracker table as plain text, e.g. `"Application Received"`, `"Interviewing"`, `"No longer in consideration (Aug 4, 2026)"`), and `PDF Referenced` — a GitHub `blob` URL to the source posting PDF in `2.JobsApplliedTo/`. `JobID` is the vault's name for the same three-digit application number shown in the repo tables' `ID` column (see **Tracker table columns** below). It is not the employer's job number; that goes in the note's `**Job ID:**` line and the tables' `Job ID` column.
+Frontmatter property keys are always capitalized: `Tags: [job-application]`, `Company`, `Role`, `JobID`, `Date Applied`, `Status` (mirror the emoji-coded status from the `README_APPLICATION_STATUS.md`/`gantt.md` tracker table as plain text, e.g. `"Application Received"`, `"Interviewing"`, `"No longer in consideration (Aug 4, 2026)"`), and `PDF Referenced` — a GitHub `blob` URL to the source posting PDF in `2.JobsApplliedTo/`. `JobID` is the vault's name for the same three-digit application number shown in the repo tables' `ID` column (see **Tracker table columns** below). It is not the employer's job number; that goes in the note's `**Job ID:**` line and the tables' `Job ID` column.
 
 ### Tracker table columns
 
-The tracker table's columns in both `README.md` and `data/more-info/gantt.md` are `ID | Job Title | Company | Location (Goal) | Date Submitted | Resume Used | Status | Job ID`. `ID` is the three-digit application number (formerly `JobID`, and before that `GitID`); `Status` holds only a 🟢/🟠/🔴 circle defined by the Status Key above the chart; `Job ID` is the employer's number from the posting PDF, or `N/A`. If an old column name reappears (e.g. from a stale edit or a merge), correct it, and update any vault note quoting that column list (currently `03 Data Layer/More Info and Gantt Data.md` and `06 Job Search Tracking/Job Application Tracker.md`) to match. `JobsTable.tsx` renders whatever header text is in the table, so this column name change alone requires no code change — it flows straight through to the live site.
+The tracker table's columns in both `README_APPLICATION_STATUS.md` and `data/more-info/gantt.md` are `ID | Job Title | Company | Location (Goal) | Date Submitted | Resume Used | Status | Job ID`. `ID` is the three-digit application number (formerly `JobID`, and before that `GitID`); `Status` holds only a 🟢/🟠/🔴 circle defined by the Status Key above the chart; `Job ID` is the employer's number from the posting PDF, or `N/A`. If an old column name reappears (e.g. from a stale edit or a merge), correct it, and update any vault note quoting that column list (currently `03 Data Layer/More Info and Gantt Data.md` and `06 Job Search Tracking/Job Application Tracker.md`) to match. `JobsTable.tsx` renders whatever header text is in the table, so this column name change alone requires no code change — it flows straight through to the live site.
 
 ### Linking the PDF Referenced property
 
@@ -113,15 +113,15 @@ The `PDF Referenced` value is a GitHub `blob` URL to the application's source PD
 `https://github.com/RileyBeenders/rileybeenders.com/blob/<branch>/2.JobsApplliedTo/<url-encoded-filename>.pdf`
 
 - **Always check the current branch before writing or updating this link.** Run `git branch --show-current` (or equivalent) at the moment you write the property, and use that exact branch name as `<branch>`. Never hardcode a branch name left over from a previous session. If the branch you're on is `main`, the link correctly reads `.../blob/main/...` — `main` is not a special case to avoid, it's just whatever the current branch happens to be.
-- URL-encode the filename the way GitHub does: spaces → `%20`, commas → `%2C`, ampersands → `%26`, and any non-ASCII character (e.g. an em dash) as its percent-encoded UTF-8 bytes (e.g. `—` → `%E2%80%94`). Parentheses can stay literal. When in doubt, reuse the exact encoded filename already present for that ID in the README/`gantt.md` tracker table rather than re-encoding by hand.
+- URL-encode the filename the way GitHub does: spaces → `%20`, commas → `%2C`, ampersands → `%26`, and any non-ASCII character (e.g. an em dash) as its percent-encoded UTF-8 bytes (e.g. `—` → `%E2%80%94`). Parentheses can stay literal. When in doubt, reuse the exact encoded filename already present for that ID in the `README_APPLICATION_STATUS.md`/`gantt.md` tracker table rather than re-encoding by hand.
 - If the repo later merges so a file only exists on `main`, re-check the branch and update every `PDF Referenced` link that still points at a deleted branch — a stale branch segment 404s.
 
 ### Creating a new application page
 
-When a new ID appears in `2.JobsApplliedTo/` and the README/`gantt.md` tracker table:
+When a new ID appears in `2.JobsApplliedTo/` and the `README_APPLICATION_STATUS.md`/`gantt.md` tracker table:
 
 1. Read the job-posting PDF in full and extract Job ID (if the posting states one internally — job-board URL IDs don't count), date posted, salary/comp range, job summary, responsibilities, required/preferred qualifications, education requirement, and benefits, exactly as the posting states them. Don't paraphrase requirements into something stronger or weaker than what's written.
-2. Pull "Date Applied" from the README/gantt tracker row for that ID.
+2. Pull "Date Applied" from the `README_APPLICATION_STATUS.md`/`gantt.md` tracker row for that ID.
 3. Build the `PDF Referenced` frontmatter link per the rule above.
 4. Write the **At Application** match: compare the posting's requirements against `data/home/skills.json`, `data/home/experience.json`, `data/home/education.json`, and `data/projects/projects.json` **as they existed on or before the application date** (check with `git log`/`git show` against that date if the current files may have changed since — see the next section). State concrete overlaps and concrete gaps; never invent supporting experience that doesn't exist in the data, matching the fact-only evidence standard used by the `create-custom-resume-pdf` procedure (`.claude/skills/create-custom-resume-pdf/SKILL.md`).
 5. Write the **Now** section using current data. If nothing relevant has changed since application, say so plainly rather than padding out an artificial difference.
@@ -139,4 +139,4 @@ Whenever `data/home/skills.json`, `data/home/experience.json`, `data/home/educat
 
 ## Related procedure
 
-`sync-charts` (`.claude/skills/sync-charts/SKILL.md`) is a narrower, chart-only counterpart: it keeps the Job Application Tracker gantt block + table identical between `README.md` and `data/more-info/gantt.md`. If a chart edit also needs to reach the vault notes, run that first, then apply the rules above.
+`sync-charts` (`.claude/skills/sync-charts/SKILL.md`) is a narrower, chart-only counterpart: it keeps the Job Application Tracker gantt block + table identical between `README_APPLICATION_STATUS.md` and `data/more-info/gantt.md`. If a chart edit also needs to reach the vault notes, run that first, then apply the rules above.

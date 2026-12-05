@@ -13,7 +13,7 @@ The page's value is that it's *curated*. Twenty-seven entries tell the story of 
 
 ## When this applies
 
-- After a commit or merge that changed how the site looks, what it can do, how it's built, or what it's for. Routine edits (a typo, a README tracker row, a job-application PDF drop) don't earn a timeline entry, though they still count toward the stats.
+- After a commit or merge that changed how the site looks, what it can do, how it's built, or what it's for. Routine edits (a typo, a `README_APPLICATION_STATUS.md` tracker row, a job-application PDF drop) don't earn a timeline entry, though they still count toward the stats.
 - On request ("update the about page", "add the dark-mode work to the timeline").
 - When `node scripts/site-stats.mjs` reports numbers that differ from the page, or lists commits since the last timeline entry.
 - **Automatically, after every push to `main`** — `.github/workflows/site-timeline-sync.yml` runs steps 1–7 and 9–10 of this procedure through Claude Code on a GitHub runner and commits the result. See **Unattended runs** below for what that run may and may not do; a local run is still how screenshots get recaptured.

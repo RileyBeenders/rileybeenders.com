@@ -18,7 +18,7 @@ CLAUDE.md                      # routing index for the agent skills + the Next.j
     create-custom-resume-html/ # same process, interactive HTML beside the PDF (build-web-resume.mjs, verify-web-resume.mjs)
     grill-my-resume/ fix-my-resume/ update-main-resume/   # steps 2 and 3, and the main resume pair
     vault-sync/SKILL.md        # keep this Obsidian vault current
-    sync-charts/SKILL.md       # README ↔ gantt.md tracker sync
+    sync-charts/SKILL.md       # README_APPLICATION_STATUS.md ↔ gantt.md tracker sync
     design-guidelines/         # light/dark reference design-token systems (SKILL.md, DESIGN.md, design-light.md, design-dark.md)
     motion-design/ motion-fluidity/ motion-layout/   # what moves and how much; how to build it; how to compose it
     site-timeline-sync/SKILL.md# keeps the site's own entry (/projects/rileybeenders-com) current from git
@@ -211,7 +211,8 @@ output/
   resumeTemplates/             # output of generateResumeTemplates.mjs (visual mockups)
 references/                    # dated snapshot resumes (Apr 2022, Sept 2025, Jan 2026) used as evidence
 
-README.md                      # project description + duplicate Gantt/tracker table + Past Disney Applications + local-dev and Studio instructions
+README.md                      # project description + local-dev and Studio instructions
+README_APPLICATION_STATUS.md   # duplicate Gantt/tracker table + Past Disney Applications (split out of README.md 2026-12-04)
 README_TODO.md                 # open content tasks
 PRODUCT.md                     # product truth for the impeccable skill (interviewed 2026-09-18, updated for Blue Sheet 2026-11-08 and Glass Tile 2026-11-09)
 DESIGN.md                      # the Glass Tile token spec in Stitch DESIGN.md format
