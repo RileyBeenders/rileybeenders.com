@@ -101,7 +101,7 @@
     "stats": [
       {
         "label": "Commits",
-        "value": 247,
+        "value": 253,
         "note": "on main and its version branches"
       },
       {
@@ -532,14 +532,32 @@
       },
       {
         "date": "2026-11-09",
-        "era": "present",
+        "era": "past",
         "title": "Glass Tile: everything is a tile",
         "summary": "The blueprint feel goes. White rounded tiles on a pale ground under a glass nav: the hero beside Now, Based in and Education tiles, the GitHub calendar, This site and Say hello, then the resume at rest. Project tiles grow into their dialogs; one grotesque for everything with a wide monospace for the small notes; a soft blue bloom at the top; dark mode turns the fills down.",
         "tags": [
           "design",
           "launch"
         ],
+        "hash": "63a0d09",
+        "files": 97,
+        "insertions": 2007,
+        "deletions": 1659,
         "screenshotId": "home-full"
+      },
+      {
+        "date": "2026-11-15",
+        "era": "past",
+        "title": "Past designs kept as a Versions gallery",
+        "summary": "The site's own entry gains a Versions block: the live design first, then Blueprint Press and Original, each with captures, dates and what it brought. Frozen snapshots of the two older builds open from it.",
+        "tags": [
+          "design",
+          "docs"
+        ],
+        "hash": "ddd0db9",
+        "files": 167,
+        "insertions": 3479,
+        "deletions": 0
       },
       {
         "date": "2026-12-01",
