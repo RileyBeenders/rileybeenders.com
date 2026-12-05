@@ -83,5 +83,5 @@ The Walt Disney Company (Corporate) houses Disney's enterprise functions. Global
 ## Related
 - [[Job Application Tracker]]
 - Source posting: `2.JobsApplliedTo/029_Technical Program Manager in New York, New York, United States of America with The Walt Disney Company _ Disney Careers.pdf`
-- Resume used: `1.ApplicationsUsed/029-RileyBeenders-Technical_Program_Manager.pdf` (3 pages, two of content and one of Selected Projects; built Dec 4, 2026; source `output/resume-html/029-RileyBeenders-Technical_Program_Manager.html`)
+- Resume used: `1.ApplicationsUsed/029-RileyBeenders-Technical_Program_Manager.pdf` (3 pages, two of content and one of Selected Projects; built and submitted Dec 4, 2026; source `output/resume-html/029-RileyBeenders-Technical_Program_Manager.html`)
 - Interactive HTML resume: `1.ApplicationsUsed/029-RileyBeenders-Technical_Program_Manager.html` (built with create-custom-resume-html; prints to the same 3-page layout as the PDF)

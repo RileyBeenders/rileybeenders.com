@@ -5,7 +5,7 @@ Role: "Sr Controls Engineer"
 JobID: "022"
 Date Applied: 2026-11-07
 Status: "Application Received"
-PDF Referenced: "https://github.com/RileyBeenders/rileybeenders.com/blob/applications/Nov7/2.JobsApplliedTo/022_Sr%20Controls%20Engineer%20at%20DISNEY.pdf"
+PDF Referenced: "https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/022_Sr%20Controls%20Engineer%20at%20DISNEY.pdf"
 ---
 
 # Sr Controls Engineer — Disney Experiences (Disneyland Resort)

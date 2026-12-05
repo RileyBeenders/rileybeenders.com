@@ -5,7 +5,7 @@ Role: "Product Mgr II, Subscriber Data"
 JobID: "027"
 Date Applied: 2026-11-07
 Status: "Application Received"
-PDF Referenced: "https://github.com/RileyBeenders/rileybeenders.com/blob/applications/Nov7/2.JobsApplliedTo/027_Product%20Mgr%20II%2C%20Subscriber%20Data%20in%20Santa%20Monica%2C%20California%2C%20United%20States%20of%20America%20with%20The%20Walt%20Disney%20Company%20_%20Disney%20Careers.pdf"
+PDF Referenced: "https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/027_Product%20Mgr%20II%2C%20Subscriber%20Data%20in%20Santa%20Monica%2C%20California%2C%20United%20States%20of%20America%20with%20The%20Walt%20Disney%20Company%20_%20Disney%20Careers.pdf"
 ---
 
 # Product Mgr II, Subscriber Data — Disney Entertainment and ESPN Product & Technology
