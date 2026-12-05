@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Riley Beenders - Disney Technical Program Manager Resume</title>
+  <style>
+    /* Source for 1.ApplicationsUsed/029-RileyBeenders-Technical_Program_Manager.pdf (application 029, 3 pages: two content, one Selected Projects).
+       Print with .claude/skills/create-custom-resume-pdf/scripts/print-resume.mjs; --m scales every gap on the
+       two core pages, --mp every gap on the Selected Projects page (page 3, forced break). Delivered at --m 1.16 (1.18 spills Education) and --mp 1.7 (the top of the allowed range). */
+    :root { --m: 1.16; --mp: 1.7; }
+    @page { size: Letter portrait; margin: 0.46in 0.50in 0.42in; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #ffffff; }
+    body {
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.55pt;
+      line-height: 1.19;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a {
+      color: #0b57d0;
+      text-decoration: underline;
+      text-decoration-thickness: 0.6pt;
+      text-underline-offset: 1.1pt;
+    }
+    header { margin: 0 0 calc(8.5pt * var(--m)); }
+    h1 { margin: 0; color: #102a43; font-size: 24pt; line-height: 1; letter-spacing: 0.15pt; }
+    .tagline {
+      margin-top: 3.5pt; color: #334e68; font-size: 10pt; font-weight: 700;
+      letter-spacing: 0.4pt; text-transform: uppercase;
+    }
+    .contact {
+      display: flex; flex-wrap: wrap; gap: 2pt 3.5pt; margin-top: 5pt;
+      color: #3f4852; font-size: 7.9pt; line-height: 1.1;
+    }
+    .contact span:not(:last-child)::after { content: "|"; margin-left: 3.5pt; color: #9aa5b1; }
+    h2 {
+      margin: calc(8.7pt * var(--m)) 0 calc(4.2pt * var(--m));
+      padding-bottom: 2pt;
+      border-bottom: 0.65pt solid #8ea3b5;
+      color: #102a43; font-size: 10pt; line-height: 1; letter-spacing: 0.5pt;
+      text-transform: uppercase;
+      break-after: avoid;
+    }
+    p { margin: 0; }
+    .summary { line-height: 1.22; }
+    .skill-line { margin: calc(2.2pt * var(--m)) 0; line-height: 1.19; }
+    .skill-line strong { color: #243b53; }
+    .prior-job {
+      margin-top: calc(6pt * var(--m));
+      padding-top: calc(5pt * var(--m));
+      border-top: 0.5pt solid #d3dde5;
+    }
+    .job-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12pt;
+      color: #111111; font-size: 9.85pt; line-height: 1.08;
+      break-after: avoid;
+    }
+    .job-head .company { font-weight: 700; }
+    .job-head .location { color: #52606d; font-weight: 400; }
+    .job-head .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .role-line {
+      display: flex; justify-content: space-between; gap: 12pt;
+      margin-top: calc(2.2pt * var(--m));
+      color: #334e68; font-size: 8.9pt; font-style: italic; line-height: 1.14;
+      break-after: avoid;
+    }
+    .role-line .dates { color: #52606d; font-style: normal; font-size: 8.85pt; white-space: nowrap; }
+    .role-line.sub { margin-top: calc(4pt * var(--m)); }
+    .context { margin-top: calc(1.5pt * var(--m)); color: #52606d; font-size: 8.6pt; line-height: 1.14; break-after: avoid; }
+    ul { margin: calc(4pt * var(--m)) 0 0 14pt; padding: 0; }
+    li { margin: 0 0 calc(2.8pt * var(--m)) 0; padding-left: 1.2pt; line-height: 1.17; break-inside: avoid; }
+    .compact-role { margin: 0 0 calc(3pt * var(--m)); font-size: 9.1pt; line-height: 1.19; break-inside: avoid; }
+    .compact-role strong { color: #1f2933; }
+    .compact-role .dates { color: #52606d; white-space: nowrap; }
+    .education-row { display: flex; justify-content: space-between; gap: 12pt; line-height: 1.16; }
+    .education-row .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .cert-list { margin: calc(3pt * var(--m)) 0 0 0; padding: 0; list-style: none; }
+    .cert-list li { display: flex; justify-content: space-between; gap: 12pt; margin: 0 0 calc(1.6pt * var(--m)); padding: 0; font-size: 9pt; line-height: 1.18; }
+    .cert-list .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .keep { break-inside: avoid; }
+
+    /* Page 3: Selected Projects, on its own page with its own gap multiplier. */
+    .projects { break-before: page; }
+    .projects h2 { margin-top: 0; margin-bottom: calc(4.2pt * var(--mp)); }
+    .projects .lede { margin-bottom: calc(2pt * var(--mp)); color: #52606d; font-size: 8.6pt; line-height: 1.16; }
+    .project { break-inside: avoid; }
+    .project + .project {
+      margin-top: calc(6pt * var(--mp));
+      padding-top: calc(5pt * var(--mp));
+      border-top: 0.5pt solid #d3dde5;
+    }
+    .project .role-line { margin-top: calc(2.2pt * var(--mp)); }
+    .project .problem { margin-top: calc(2.4pt * var(--mp)); line-height: 1.19; }
+    .project .problem strong { color: #243b53; }
+    .project ul { margin-top: calc(3pt * var(--mp)); }
+    .project li { margin-bottom: calc(2.6pt * var(--mp)); }
+
+    /* Screen-only extras for the interactive HTML resume; never printed. */
+    .web-only { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Riley Beenders</h1>
+    <div class="tagline">R&amp;D, Electro-Mechanical and Automation Engineer</div>
+    <div class="contact" aria-label="Contact information">
+      <span>Bethlehem, PA</span>
+      <span>Open to relocation (New York, NY)</span>
+      <span><a href="tel:+14845234431">(484) 523-4431</a></span>
+      <span><a href="mailto:rileybeenders@gmail.com">rileybeenders@gmail.com</a></span>
+      <span><a href="https://rileybeenders.com">rileybeenders.com</a></span>
+      <span><a href="https://linkedin.com/in/riley-beenders">linkedin.com/in/riley-beenders</a></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">Engineer who runs technical programs from intake and requirements through delivery, tracking, and leadership reporting, and treats risk, compliance, and verification as part of the work rather than a final gate. Finds the process gap behind a recurring problem, sees the fix through, and keeps everyone from the production floor to global leadership working from the same status.</p>
+    </section>
+
+    <section>
+      <h2>Core Expertise</h2>
+      <p class="skill-line"><strong>Program Management:</strong> Requirements elicitation with users and external partners; scope, estimates, and project budgets; prioritization and milestone tracking; Kanban boards in Microsoft Teams; status reporting to global leadership; stakeholder communication; vendor coordination; worldwide project collaboration</p>
+      <p class="skill-line"><strong>Risk &amp; Compliance:</strong> Risk analysis and mitigation; product safety and regulatory compliance to EU and U.S. standards; 2006/42/EC Machinery Directive; root cause analysis; incident reports for leadership; inventory audit and reconciliation; process optimization; Lean Six Sigma</p>
+      <p class="skill-line"><strong>Data &amp; Reporting:</strong> Live production dashboards; data logging and process analysis; data migration; Microsoft Dynamics 365 Business Central; SQLite; technical writing and documentation</p>
+      <p class="skill-line"><strong>Technology &amp; Security:</strong> Network security and access control; VLAN segmentation; reverse proxy and firewall routing; Windows/Linux systems administration; Kubernetes and Docker; Python; Git and GitHub; Claude and Claude Code; Microsoft Copilot; GitHub Copilot</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <article class="job">
+        <div class="job-head">
+          <div><span class="company">Proteor / Proteor Printing Solutions</span> <span class="location">| Coplay, PA</span></div>
+          <div class="dates">January 2025 - Present</div>
+        </div>
+        <p class="role-line"><span>Lead, Research &amp; Development Engineer</span></p>
+        <p class="context">Proteor acquired Filament Innovations in January 2025, and the CTO role below continued as Lead R&amp;D Engineer for the same product line, now Proteor Print.</p>
+        <ul>
+          <li>Performed risk analysis and mitigations to EU and U.S. standards across ProteorPrint hardware and cloud products.</li>
+          <li>Traced the discrepancies in the 2026 Business Central inventory count, which I led across every item, to production orders processed without verification that never took items out of inventory, and helped move the plant to a more warehouse-focused workflow.</li>
+          <li>Took the Coplay location's Microsoft Dynamics 365 Business Central, Microsoft's SaaS ERP hosted on Azure, from evaluation to live production in five weeks: two weeks evaluating the software, then three migrating more than 2,000 items and 150+ products into the live system, reconciling inventory counts on the floor, and syncing SKUs with Proteor's global locations.<details class="web-only more"><summary>Details</summary><p>The whole facility of 10 to 15 people works in it, and 10 to 30 more at Proteor locations worldwide reference it. The main point of contact for the system is at Proteor's headquarters in France.</p></details></li>
+          <li>Present project status, constraints, and budgets at Proteor's monthly USA review with leadership from its global locations, and write incident reports for leadership.</li>
+          <li>Estimate and track the budget of every engineering project, build its BOMs, and maintain each product's unit cost in Business Central.</li>
+          <li>Start every project from a stated goal and gather requirements from the technicians and operators who will use the result, building operational changes around how they actually work rather than how I think they should.</li>
+          <li>Track engineering work on Kanban boards integrated into the team's Microsoft Teams channels and in GitHub.</li>
+          <li>Gave operators, the packing bench, and management live visibility into all three filament extrusion lines with ExtrusionStudio, a quality and production data system I took from a LabVIEW proof of concept to a Python service live since October 2026 with no unplanned outage during production.<details class="web-only more"><summary>Details</summary><p>The proof of concept proved the gauge communication but was one program compiled once per line, so a line could not be added without a rebuild and nothing it measured was tied to a spool. The rebuild kept what worked and fixed those two limits first. <a href="https://rileybeenders.com/projects/extrusionstudio">Read the case study</a>.</p></details></li>
+          <li>Use ExtrusionStudio's production history to estimate how many spools of each material the plant can complete in a week, and keep a running history of the schedule and material parameters.</li>
+          <li>Replaced full-sheet label printing with print-on-demand thermal labels, removing up to about 30% of label waste per run.</li>
+          <li>Owned the ICARUS-Lite, a compact industrial printer for prosthetic and orthotic production, from design and development through commercialization against unit goals of 60 in 2025 and 100 in 2026, including the product changes supporting conformity with the 2006/42/EC Machinery Directive.</li>
+          <li>Use Claude Code, Cursor, and local models in LM Studio across software, simulation, and design work. Brought new hardware into the ICARUS-Pro for EU and CE requirements by defining the I/O and testing each device myself, then using AI to help write the coordinating scripts, all tested locally before deployment.<details class="web-only more"><summary>Details</summary><p>AI-generated or AI-optimized 3D files go through a staged, manual process with a human check at each step: models are imported into existing slicers to verify they are watertight, and physical parts get a visual inspection before the design moves on.</p></details></li>
+          <li>Contributed the machine requirements and integration for ProteorPrintOS, built with an external software partner on SimplyPrint, giving users remote operation, live video, AI-assisted failure alerts, and material, waste, and outcome metrics.</li>
+          <li>Managed and expanded the division's IT infrastructure after the acquisition, standardizing software and internal processes to align with Proteor's company-wide systems.</li>
+          <li>Serve as the plant's technical subject-matter expert and the escalation point for customer issues that go beyond what support can resolve, across mechanical faults, electrical faults, and user error.</li>
+          <li>Work directly with equipment and software vendors to resolve issues on the Siemens PLC-controlled extrusion lines and the Duet3D printer controls, regularly into nights and early mornings.</li>
+          <li>Developing an offline version of the ICARUS-Lite and ICARUS-Pro control screen with over-the-air automated updates, so customers can run without a Wi-Fi or Ethernet connection.</li>
+          <li>Act as Hiring Manager for engineering roles, conducting technical interviews and owning final hiring decisions.</li>
+        </ul>
+      </article>
+
+      <article class="job prior-job">
+        <div class="job-head">
+          <div><span class="company">Filament Innovations</span> <span class="location">| Whitehall, PA</span></div>
+          <div class="dates">May 2020 - January 2025</div>
+        </div>
+        <p class="context">Across these roles, wrote customer proposals, scopes of work, and estimates, and began tracking project budgets.</p>
+        <p class="role-line sub"><span>Chief Technology Officer</span><span class="dates">January 2023 - January 2025</span></p>
+        <ul>
+          <li>Oversaw the product-development pipeline, internal IT infrastructure, and technology strategy while keeping hands-on responsibility for mechanical, electrical, firmware, and software systems, and gave the CEO and the company regular updates as designs and software iterated.</li>
+          <li>Replaced separate manual workflows with a self-developed ERP/CRM that tracked orders, inventory, tasks, projects, and customer interactions in one system, generated BOMs dynamically, and linked design data to purchasing; designed and hosted it on a redundant Kubernetes cluster.</li>
+          <li>Led the design and launch of Gen3 POSEIDON, the flagship's production redesign, combining a 1 m³ build volume, filament-and-pellet dual extrusion, and braked Z drives that prevent uncontrolled motion during power loss.</li>
+        </ul>
+        <p class="role-line sub"><span>Lead Electro-Mechanical Engineer</span><span class="dates">June 2022 - January 2023</span></p>
+        <ul>
+          <li>Removed a manufacturing bottleneck with independently testable electronics enclosures that installed in minutes, coordinating custom harnesses, cut panels, and hardware improvements with vendors.</li>
+          <li>Integrated a multi-board CAN-bus control architecture that simplified wiring and debugging on larger, modular machines.</li>
+        </ul>
+        <p class="role-line sub"><span>Industrial Engineer</span><span class="dates">April 2021 - June 2022</span></p>
+        <ul>
+          <li>Delivered THE KRAKEN, a 1 x 2 x 1.5 m hybrid pellet-and-filament gantry machine for a client producing the world's largest 3D-printed statue, carrying it from CAD, BOM, and sourcing through fabrication, assembly, and firmware tuning to customer support and operator training.</li>
+          <li>Developed next-generation ICARUS and POSEIDON models with higher-performance components and expanded motion safety through NEMA 34 motors, planetary gearboxes, and power-failure brakes.</li>
+        </ul>
+        <p class="role-line sub"><span>Engineering Technician</span><span class="dates">May 2020 - April 2021</span></p>
+        <ul>
+          <li>Diagnosed mechanical and electrical problems during assembly and operation, improving early product reliability.</li>
+          <li>Tuned, calibrated, and optimized machine parameters while documenting design limitations and improvement opportunities.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Additional Relevant Experience</h2>
+      <p class="compact-role"><strong>Carver House Homeowners Association - Treasurer</strong> <span class="dates">| April 2026 - Present</span> | Manage the banking and monthly insurance payments for an association of about 80 units, and help establish a community-focused member board in place of a property management company, remaining Treasurer through a mid-year restructure.</p>
+      <p class="compact-role"><strong>Northampton Area School District - Computer / Network Technician</strong> <span class="dates">| June 2016 - August 2019</span> | Built network infrastructure and deployed more than 750 wireless access points across six school buildings; accelerated deployment of more than 2,500 Chromebooks with an Arduino-based tool that automated setup-data entry, and coordinated final device distribution with school administrators.</p>
+      <p class="compact-role"><strong>Blue Mountain Ski Resort - Ski Lift Operator</strong> <span class="dates">| November 2019 - January 2021</span> | Operated lifts and assisted thousands of guests with ticketing, weather, and slope information; performed motor and control safety checks and supported the maintenance team during lift breakdowns.</p>
+    </section>
+
+    <section class="keep">
+      <h2>Education &amp; Certifications</h2>
+      <div class="education-row">
+        <p><strong>Penn State University</strong> | B.S., Electro-Mechanical Engineering</p>
+        <p class="dates">December 2024</p>
+      </div>
+      <ul class="cert-list">
+        <li><span>Machine Learning Onramp, MathWorks</span><span class="dates">2026</span></li>
+        <li><span>MATLAB Onramp, MathWorks</span><span class="dates">2026</span></li>
+        <li><span>Simulink Onramp, MathWorks</span><span class="dates">2026</span></li>
+        <li><span>Simscape Onramp, MathWorks</span><span class="dates">2026</span></li>
+        <li><span>Lean Six Sigma Yellow Belt, Educate 360</span><span class="dates">2025</span></li>
+        <li><span>Lean Six Sigma White Belt, Educate 360</span><span class="dates">2025</span></li>
+        <li><span>Certificate in Engineering Design and Tools, Penn State University</span><span class="dates">2023</span></li>
+        <li><span>Mechanical Engineering Certificate, Lafayette College</span><span class="dates">2019</span></li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <h2>Selected Projects</h2>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">ExtrusionStudio</span> <span class="location">| Plant measurement and production data system, Proteor</span></div>
+          <div class="dates">September 2025 - Present</div>
+        </div>
+        <p class="role-line"><span class="stack">Python, asyncio, Modbus TCP, Starlette, SQLite, Server-Sent Events, Raspberry Pi</span></p>
+        <p class="problem"><strong>Problem:</strong> Each extrusion line had a tri-axial laser gauge, and the only record of a spool's diameter was whatever an operator wrote down. The plant needed every reading captured, every spool judged against its tolerance, and the result visible to the operator, the packing bench, and management at once.</p>
+        <ul>
+          <li>Made every spool traceable: each one is logged to its own CSV and a SQLite run table under a serial, the packing bench approves, inspects, or rejects it with the reasons recorded on that serial, and an approved spool gets an HTML certificate.</li>
+          <li>Added a calibration phase that times the filament from the laser to the spool, a delay of one to two minutes through the accumulator, so each reading and alarm lands on the spool it is actually wound on rather than the one under the laser.</li>
+          <li>Split the interface into a panel per audience (a projector view for the floor, a touch screen per line, the packing bench, and a statistics TV), each its own process streamed over Server-Sent Events, and only Admin Settings may talk to the gauges.</li>
+          <li>Deployed Raspberry Pi kiosks that boot straight to their page, check in with the server, and are updated, configured, and power-switched with the work hours from one Server Settings panel.</li>
+          <li>Wrote a Modbus simulator by hand that shares no code with the client, so a test cannot hide the same bug twice.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">Unified UniFi Network</span> <span class="location">| Network infrastructure, Proteor plus two residential sites</span></div>
+          <div class="dates">March 2024 - Present</div>
+        </div>
+        <p class="role-line"><span class="stack">Ubiquiti UniFi cloud gateways, VLANs, DHCP, DNS, network monitoring</span></p>
+        <p class="problem"><strong>Problem:</strong> As production grew, the plant's consumer mesh network assigned the same IP address to machines that came online together and never reliably detected or resolved the conflicts.</p>
+        <ul>
+          <li>Replaced it with a centrally managed UniFi network that separates production equipment, work devices, and IoT devices onto their own VLANs for security, which reduced IP conflicts and network-related downtime; all three sites are configured and monitored remotely from one interface.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">BulkSSH</span> <span class="location">| Windows desktop app,</span> <a href="https://github.com/RileyBeenders/BulkSSH">github.com/RileyBeenders/BulkSSH</a></div>
+          <div class="dates">October 2026 - Present</div>
+        </div>
+        <p class="role-line"><span class="stack">TypeScript, Electron, Node.js, SSH</span></p>
+        <p class="problem"><strong>Problem:</strong> Testing ExtrusionStudio's Pi kiosks meant repeating the same commands on every Pi, one SSH window at a time, after every change to the image.</p>
+        <ul>
+          <li>Opens many devices in a grid of live terminals, mirrors keystrokes to every ticked device, or broadcasts one command and collects each device's output and exit code, so an image change is tried on every Pi in one pass.</li>
+          <li>Built the safeguards in from the start: risky commands such as reboot or rm -r need confirming before they reach several devices, host keys are never accepted silently, and saved passwords are optional and encrypted with the Windows account.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">RB's Auto App Updater</span> <span class="location">| Windows utility</span></div>
+          <div class="dates">September 2026</div>
+        </div>
+        <p class="role-line"><span class="stack">PowerShell, WinGet, Windows Task Scheduler, GitHub, SHA-256 verification</span></p>
+        <p class="problem"><strong>Problem:</strong> Windows applications update through different methods, so keeping dozens of them current meant visiting websites, downloading installers, and running each one by hand.</p>
+        <ul>
+          <li>Updates every WinGet-managed application with one double-click, upgrading each package on its own so a single failure never stops the rest. Administrator approval is asked once at setup: a non-elevated launcher in the user's profile hands off to protected worker scripts that a registered scheduled task runs.</li>
+          <li>Explains failures in plain language instead of WinGet exit codes, such as security blocked, restart needed, and application in use, and keeps detailed logs that make remote troubleshooting possible.</li>
+          <li>Keeps itself current from a public repository, installing a newer script only after its SHA-256 hash matches the manifest.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">RileyBeenders.com</span> <span class="location">| Portfolio site,</span> <a href="https://rileybeenders.com/projects/rileybeenders-com">rileybeenders.com/projects/rileybeenders-com</a></div>
+          <div class="dates">June 2026 - Present</div>
+        </div>
+        <p class="role-line"><span class="stack">Next.js, React, TypeScript, GitHub Actions, Playwright, Claude Code</span></p>
+        <p class="problem"><strong>Problem:</strong> Content, layout, and styling started tangled in one file, so every visual change risked the content and every content change risked the layout.</p>
+        <ul>
+          <li>Split one resume JSON into focused data files merged at build time, with one source feeding the site, its job-application tracker, and every tailored resume, so each claim traces back to a data file.</li>
+          <li>Wrote agent skills as plain-markdown procedures, with a router that picks which apply to a request. Scripts validate each output before a person approves it, and a GitHub Actions workflow refreshes the site's statistics and timeline on every push.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
