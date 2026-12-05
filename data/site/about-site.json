@@ -101,12 +101,12 @@
     "stats": [
       {
         "label": "Commits",
-        "value": 196,
+        "value": 247,
         "note": "on main and its version branches"
       },
       {
         "label": "Days in motion",
-        "value": 134,
+        "value": 160,
         "note": "since the first commit"
       },
       {
@@ -116,12 +116,12 @@
       },
       {
         "label": "Vault notes",
-        "value": 53,
+        "value": 55,
         "note": "kept in sync by an agent"
       },
       {
         "label": "Applications tracked",
-        "value": 27,
+        "value": 29,
         "note": "each with a tailored PDF"
       },
       {
@@ -204,7 +204,7 @@
       {
         "date": "2026-06-28",
         "era": "past",
-        "hash": "14c5bde",
+        "hash": "d1cd188",
         "title": "Genesis",
         "summary": "An interactive resume scaffold lands: one big resume JSON, a Next.js app, and a fixed lucide-react import. Nineteen files.",
         "tags": [
@@ -218,7 +218,7 @@
       {
         "date": "2026-07-10",
         "era": "past",
-        "hash": "52a069a",
+        "hash": "8599fdc",
         "title": "Coming Soon, and learning to deploy",
         "summary": "A holding page goes up so the deployment and reverse-proxy questions get answered before the design does.",
         "tags": [
@@ -231,7 +231,7 @@
       {
         "date": "2026-07-20",
         "era": "past",
-        "hash": "62e43ef",
+        "hash": "a20f51c",
         "title": "The data split",
         "summary": "One JSON becomes a folder of focused files (header, summary, experience, skills, education, projects, proofs), merged at build time. Every later feature depends on this.",
         "tags": [
@@ -244,7 +244,7 @@
       {
         "date": "2026-07-31",
         "era": "past",
-        "hash": "81b334c",
+        "hash": "17ded8c",
         "title": "LIVE!",
         "summary": "V1.0 declared complete, a Download PDF button wired up, and the site goes public the same day.",
         "tags": [
@@ -257,7 +257,7 @@
       {
         "date": "2026-07-31",
         "era": "past",
-        "hash": "3eec2c9",
+        "hash": "7890dc3",
         "title": "First application submitted",
         "summary": "The reason the site exists starts working: the first job application goes out with a resume built from the same data, and the tracker begins.",
         "tags": [
@@ -280,7 +280,7 @@
       {
         "date": "2026-08-02",
         "era": "past",
-        "hash": "e250a16",
+        "hash": "32252c3",
         "title": "The first agent instructions",
         "summary": "\"Implemented AI\": a SKILL.md tells any coding agent how to generate a tailored resume PDF from a job posting. The agent layer begins.",
         "tags": [
@@ -293,7 +293,7 @@
       {
         "date": "2026-08-02",
         "era": "past",
-        "hash": "569bad2",
+        "hash": "02ec7d8",
         "title": "Version 2.0 on main",
         "summary": "Analytics, speed insights, and the application archive move onto main. The largest commit in the history by file count.",
         "tags": [
@@ -317,7 +317,7 @@
       {
         "date": "2026-08-17",
         "era": "past",
-        "hash": "77ea20d",
+        "hash": "b01ed64",
         "title": "Sitewide update",
         "summary": "Version 2.1: a pass over every page while applications keep going out in the background.",
         "tags": [
@@ -330,7 +330,7 @@
       {
         "date": "2026-08-22",
         "era": "past",
-        "hash": "71fe57e",
+        "hash": "461b9ed",
         "title": "The vault joins the repo",
         "summary": "An Obsidian vault documenting every route, component, data file, and pipeline is checked in, with a vault-sync skill that makes agents keep it current.",
         "tags": [
@@ -344,7 +344,7 @@
       {
         "date": "2026-08-27",
         "era": "past",
-        "hash": "73c552e",
+        "hash": "2dcaf9e",
         "title": "Blueprint Press previewed at /v3",
         "summary": "A new design direction: paper and ink, hairline rules, a blueprint grid texture, Instrument Serif and Spectral. Built beside the old design so both could be compared live.",
         "tags": [
@@ -358,7 +358,7 @@
       {
         "date": "2026-08-27",
         "era": "past",
-        "hash": "f7214c2",
+        "hash": "d26539b",
         "title": "Blueprint Press goes live, classic retired",
         "summary": "The new design is promoted to the root, the old one is deleted so the site has one set of URLs, and a favicon and social card land the same day.",
         "tags": [
@@ -372,7 +372,7 @@
       {
         "date": "2026-08-28",
         "era": "past",
-        "hash": "d269f8a",
+        "hash": "2d33d32",
         "title": "Vault and agent rework",
         "summary": "One bundled SKILL.md is split into self-contained procedures, each matching its folder, with a README that routes between them.",
         "tags": [
@@ -386,7 +386,7 @@
       {
         "date": "2026-09-12",
         "era": "past",
-        "hash": "1efda07",
+        "hash": "62f0dce",
         "title": "Dark mode",
         "summary": "Paper and ink swap to the palette's dark pair; everything else stays. A theme toggle in the nav, remembered per device.",
         "tags": [
@@ -400,7 +400,7 @@
       {
         "date": "2026-09-12",
         "era": "past",
-        "hash": "72823d7",
+        "hash": "32f6bbf",
         "title": "The Studio",
         "summary": "A local, dependency-free content editor that reads and writes the data files through a schema-driven form, with backups, atomic writes, and conflict checks. The projects page is rebuilt alongside it.",
         "tags": [
@@ -414,7 +414,7 @@
       {
         "date": "2026-09-12",
         "era": "past",
-        "hash": "6e7dc86",
+        "hash": "977fe73",
         "title": "Themes and fonts from the Studio",
         "summary": "Ten palettes plus custom colors, and three font roles, all chosen from a form and applied site-wide as CSS tokens.",
         "tags": [
@@ -428,7 +428,7 @@
       {
         "date": "2026-09-13",
         "era": "past",
-        "hash": "4206ad9",
+        "hash": "0ac7d8c",
         "title": "Agent skills reworked",
         "summary": "Thirteen generic frontend-design skills are vendored in with a lock file, and every repo procedure is registered so any agent can find it.",
         "tags": [
@@ -441,7 +441,7 @@
       {
         "date": "2026-09-13",
         "era": "past",
-        "hash": "32a51c7",
+        "hash": "f2e09b5",
         "title": "Projects page: calm, then in motion",
         "summary": "The pinned, scroll-jacked project panel is replaced by an editorial flow, then given its motion: staggered bullets, media parallax, a scroll-filled spine, and photo wipes.",
         "tags": [
@@ -456,7 +456,7 @@
       {
         "date": "2026-09-16",
         "era": "past",
-        "hash": "6526179",
+        "hash": "23685f0",
         "title": "First project published",
         "summary": "ICARUS-Lite goes live with six photos and a full case study, and resume bullets gain reactive action words that take the accent on hover.",
         "tags": [
@@ -477,7 +477,7 @@
           "content"
         ],
         "screenshotId": "feature",
-        "hash": "3a9f0ba",
+        "hash": "1ca6cb9",
         "files": 40,
         "insertions": 1202,
         "deletions": 464
@@ -510,7 +510,11 @@
         "tags": [
           "agents",
           "data"
-        ]
+        ],
+        "hash": "fecb77d",
+        "files": 13,
+        "insertions": 1879,
+        "deletions": 4
       },
       {
         "date": "2026-11-08",
@@ -520,7 +524,11 @@
         "tags": [
           "design",
           "launch"
-        ]
+        ],
+        "hash": "8d75e07",
+        "files": 121,
+        "insertions": 5834,
+        "deletions": 4861
       },
       {
         "date": "2026-11-09",
