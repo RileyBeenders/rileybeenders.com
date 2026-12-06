@@ -108,10 +108,10 @@ Every screenshot has a light capture (`src`) and a dark one (`srcDark`). `Themed
 
 The shape is `types/about-site.ts` → `AboutSiteData`: `meta`, `hero { title, tagline }`, `storyHeading`, `outro { lead, body }`, `dates`, `summary`, `bullets`, `images`, optional `caseStudy` (`ProjectAdditionalInfo`), and `feature` (`ProjectFeature`: `intro`, `stats[]`, `timeline[]`, `pillars[]`, `screenshots[]`, `backend`, and the heading fields). The feature types live in `types/resume.ts`. The screenshots are served from `public/project-images/rileybeenders-com/`.
 
-As of 2026-12-05:
+As of 2026-12-06:
 
 - **The timeline** holds 28 entries: 27 past (the last, "Past designs kept as a Versions gallery", 2026-11-15), none present, and 1 planned ("contact@ inbox and the beta cut-over", 2026-12-01).
-- **The six stats** read Commits 258 · Days in motion 160 · Agent skills 48 · Vault notes 55 · Applications tracked 29 · Projects queued 6.
+- **The six stats** read Commits 260 · Days in motion 161 · Agent skills 48 · Vault notes 56 · Applications tracked 30 · Projects queued 6.
 - **The first pillar** is titled "Three designs on one data set" and ends with a paragraph on Glass Tile; the hero captions say "Home · Glass Tile · light" (and dark).
 
 It is edited in the Studio under **About this site**. The rail group is "About this site" → `/projects/rileybeenders-com`, holding the `aboutSite` and `moreInfo` keys, the latter relabelled **Application tracker**. `StudioLink` on this page opens `#aboutSite`. It is refreshed by the `site-timeline-sync` procedure, locally on request and unattended after every push to `main` by `.github/workflows/site-timeline-sync.yml` (see [[Repository Agent Skills]]).
