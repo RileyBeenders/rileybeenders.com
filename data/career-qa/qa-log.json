@@ -105,31 +105,31 @@
     {
       "id": "2026-10-20-06",
       "asked": "2026-10-20",
-      "answered": null,
-      "status": "open",
+      "answered": "2026-12-06",
+      "status": "answered",
       "source": "follow-up to 2026-10-20-04",
       "topics": [
         "ICARUS-Lite",
         "sales goals"
       ],
       "question": "Did ICARUS-Lite meet its 2025 goal of 60 units? How many units were delivered in 2025?",
-      "answer": null,
-      "notes": "Riley chose not to include delivered units on the site or resumes (2026-11-06). Do not ask again unless Riley raises it.",
+      "answer": "Answered privately. The figures are held in private/career-evidence.md and are not for the site or resumes.",
+      "notes": "Riley, 2026-12-06: never use direct unit numbers on resumes or the live website. Do not ask again.",
       "usedIn": []
     },
     {
       "id": "2026-10-20-07",
       "asked": "2026-10-20",
-      "answered": null,
-      "status": "open",
+      "answered": "2026-12-06",
+      "status": "answered",
       "source": "follow-up to 2026-10-20-04",
       "topics": [
         "ICARUS-Lite",
         "sales goals"
       ],
       "question": "How many ICARUS-Lite units have been delivered so far in 2026, against the goal of 100?",
-      "answer": null,
-      "notes": "Riley chose not to include delivered units on the site or resumes (2026-11-06). Do not ask again unless Riley raises it.",
+      "answer": "Answered privately. The figures are held in private/career-evidence.md and are not for the site or resumes.",
+      "notes": "Riley, 2026-12-06: never use direct unit numbers on resumes or the live website. Do not ask again.",
       "usedIn": []
     },
     {
@@ -306,17 +306,19 @@
     {
       "id": "2026-10-20-19",
       "asked": "2026-10-20",
-      "answered": null,
-      "status": "open",
+      "answered": "2026-12-06",
+      "status": "answered",
       "source": "grill-my-resume, posting-free pass, Disney Imagineering and Ride Controls baseline resume (RileyBeenders_Disney_Imagineering_Ride_Controls.pdf)",
       "topics": [
         "ICARUS-Lite",
         "assembly time"
       ],
       "question": "Is there a before-and-after figure behind the 80% assembly-time reduction on ICARUS-Lite, for example hours per unit before and after?",
-      "answer": null,
-      "notes": null,
-      "usedIn": []
+      "answer": "Yes. Earlier designs were built as one long sequence by two to three people. The current design is arranged so that two to three people can each work on a separate sub-assembly before everything is brought together, with the bulk of the wiring completed ahead of time. Building several units at once saves further tedious work by combining the same step across units.",
+      "notes": "Riley also gave before-and-after build hours on 2026-12-06. They are held in private/career-evidence.md and stay off the site and resumes; see 2026-12-06-03.",
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
     },
     {
       "id": "2026-10-20-20",
@@ -731,17 +733,19 @@
     {
       "id": "2026-11-07-11",
       "asked": "2026-11-07",
-      "answered": null,
-      "status": "open",
+      "answered": "2026-12-06",
+      "status": "answered",
       "source": "grill-my-resume, application 022 (Disney Sr Controls Engineer, 022-RileyBeenders-Sr_Controls_Engineer.pdf)",
       "topics": [
         "mentoring",
         "leadership"
       ],
       "question": "Do you train or mentor the engineer you hired, or technicians on the floor? If so, what does that look like day to day?",
-      "answer": null,
+      "answer": "Yes. I direct the work of the engineering staff I bring on: I run the design reviews and guide the path of the work. Performance reviews are done by our manager, who does not set the day-to-day direction. The hiring was to take on part of my workload.",
       "notes": "The posting asks the hire to mentor early-career staff. Any answer must stay free of headcount (see private/career-evidence.md).",
-      "usedIn": []
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
     },
     {
       "id": "2026-11-07-12",
@@ -994,6 +998,114 @@
       "answer": null,
       "notes": "Follow-up to 2026-11-14-12. Stays off resumes as a shipped feature until it runs in production.",
       "usedIn": []
+    },
+    {
+      "id": "2026-12-06-01",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "grill-my-resume, application 030 (Formlabs Senior Advanced Manufacturing Manager, 030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf)",
+      "topics": [
+        "suppliers",
+        "overseas manufacturers",
+        "linear motors"
+      ],
+      "question": "Have you worked with overseas manufacturers?",
+      "answer": "Yes. I work with manufacturers daily, mostly over WhatsApp and outside office hours because they work in a different time zone. In the early days of bringing in magnetic linear motion, I also joined video calls with them to bridge the connection between our hardware and theirs.",
+      "notes": null,
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-06-02",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "grill-my-resume, application 030 (Formlabs Senior Advanced Manufacturing Manager, 030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf)",
+      "topics": [
+        "sheet metal",
+        "fabrication"
+      ],
+      "question": "Can the fabricated aluminum panels be called sheet metal?",
+      "answer": "Yes. The fabricated aluminum panels are sheet metal. They go through the same processes as the steel sheet-metal parts, whether a part is flat, bent, or has hardware added.",
+      "notes": null,
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-06-03",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "grill-my-resume, application 030 (Formlabs Senior Advanced Manufacturing Manager, 030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf)",
+      "topics": [
+        "ICARUS-Lite",
+        "assembly time"
+      ],
+      "question": "Can the before-and-after build hours behind the ICARUS-Lite assembly-time reduction appear on the site and resumes, and should the published 80% figure change to match them?",
+      "answer": "Keep the published 80% figure. The build hours stay private and off the site and resumes.",
+      "notes": "Follow-up to 2026-10-20-19. The hours are in private/career-evidence.md.",
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-06-04",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "Riley, correcting the application 030 form answer (Formlabs Senior Advanced Manufacturing Manager)",
+      "topics": [
+        "ICARUS-Lite",
+        "electrical design",
+        "120/240 VAC",
+        "mistake-proofing"
+      ],
+      "question": "Does the ICARUS-Lite adapt to 120 VAC or 240 VAC input automatically?",
+      "answer": "No. It does not adapt automatically. The user must set the voltage switch before first plugging in the system. The product now ships with multiple warnings on the machine: stickers over the power button and the power input module, and a notice on the nameplate. The nameplate is custom for each machine and holds its serial number.",
+      "notes": "Never write that the machine adapts or switches automatically; \"adaptable to\" and \"supports both\" are accurate. The custom nameplate and serial number are for documentation only and are not to be stated in resumes or application answers (Riley, 2026-12-06).",
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager-Application_Answers.txt"
+      ]
+    },
+    {
+      "id": "2026-12-06-05",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "Riley, adding to the application 030 form answer (Formlabs Senior Advanced Manufacturing Manager)",
+      "topics": [
+        "cloud connection",
+        "remote monitoring",
+        "customer support",
+        "ProteorPrintOS"
+      ],
+      "question": "What remote monitoring, viewing, and assistance do the machines have, and who built it?",
+      "answer": "Before, the machines had no cloud connection. Now all of our machines are connected to the cloud for updates, more personalized customer support, and easier use of the machine when you are not on the same network. This includes remote monitoring, viewing, and assistance. I implemented and built all of it.",
+      "notes": "data/home/experience.json and the proteor-print project still say Riley \"assisted in implementation\" of ProteorPrintOS with SimplyPrint and an external software partner. Site wording is unchanged until Riley reviews it (Proteor copy rule, 2026-11-14-08).",
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager-Application_Answers.txt"
+      ]
+    },
+    {
+      "id": "2026-12-06-06",
+      "asked": "2026-12-06",
+      "answered": "2026-12-06",
+      "status": "answered",
+      "source": "Riley, revising the linear motor project on the application 030 resume (Formlabs Senior Advanced Manufacturing Manager)",
+      "topics": [
+        "linear motors",
+        "travel speed",
+        "ballscrews"
+      ],
+      "question": "What problem did the move from ballscrews to linear motors solve on the larger printers?",
+      "answer": "Ballscrews limited travel speeds on our larger printers. Moving to linear motors raised travel-move speed to roughly 6.7 times what the ballscrew drives allowed.",
+      "notes": "Riley gave the before-and-after speeds and asked that the mm/s figures not be stated; they are in private/career-evidence.md and only the calculated ratio is used. On the 030 resume the project is titled \"Linear Motor Development\" and carries no accuracy or payload figures.",
+      "usedIn": [
+        "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
+      ]
     }
   ]
 }

@@ -37,3 +37,8 @@ private/
 # beside it is meant to be committed. Critiques are timestamped run outputs.
 .impeccable/live/server.json
 .impeccable/critique/
+
+# Application form answers can hold headcount and other held facts; keep them local.
+1.ApplicationsUsed/*-Application_Answers.txt
+# Word lock files left while a document is open.
+~$*

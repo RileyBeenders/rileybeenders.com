@@ -10,7 +10,7 @@ The repo doubles as the owner's personal job-search system of record. This note 
 
 | Folder | Contents |
 |---|---|
-| `2.JobsApplliedTo/` | The **original job posting** PDF for each application, numbered `001`–`029`, named `<ID>_<Job Title> at <Company>[ - <date/slug>].pdf`. (Note the double-l `Applliedto` spelling — the `create-custom-resume-pdf` procedure resolves near-misses to it.) |
+| `2.JobsApplliedTo/` | The **original job posting** PDF for each application, numbered `001`–`030`, named `<ID>_<Job Title> at <Company>[ - <date/slug>].pdf`. (Note the double-l `Applliedto` spelling — the `create-custom-resume-pdf` procedure resolves near-misses to it.) |
 | `1.ApplicationsUsed/` | The **actual tailored resume/cover letter** submitted for each application — the deliverable of the `create-custom-resume-pdf` agent procedure. From 2026-11-07 both resume skills write here directly as `<ID>-RileyBeenders-<Job_Title>.pdf` / `.html`; earlier files keep their original names. Includes a `000_` website-generated baseline, matching cover letters (`.docx` + `.pdf`) for applications 011, 012, 013, the role-specific Disney Applied AI resumes for 015 and 016, the 2-page Disney resumes for 017–021, the Disney Sr Controls Engineer resume for 022, the 2-page Disney Program Engineer resume for 023, the 3-page Disney Senior Systems Engineer resume for 024 (two core pages plus Selected Projects), and 3-page PDF + interactive HTML resumes in the same layout for 025 (Senior Production Site Reliability Engineer - PH), 026 (Product Designer II, Commerce), and 027 (Product Mgr II, Subscriber Data), built and submitted Nov 7, 2026; 023 and 024 were built, grilled, and fixed through the resume chain. |
 | `output/pdf/` | Generated resume PDF variants, including the Disney Forward Deployed Engineer and Forward Deployed Product Engineer resumes, the full-length and `_2-Page` variants for applications 017–021, plus the `v1`/`v2` Disney Ride Control **reference resumes** the procedure matches its layout to. |
 | `references/` | Dated **snapshot resumes** (`RileyBeenders_Apr2022.pdf`, `_Sept2025.pdf`, `_Jan2026.pdf`) kept as historical evidence of how the resume has evolved, and as reference material the `create-custom-resume-pdf` procedure can draw layout/content cues from. |
@@ -57,6 +57,7 @@ Both `README_APPLICATION_STATUS.md` (split out of `README.md` on 2026-12-04) and
 | [[027 Disney - Product Mgr II Subscriber Data\|027]] | Disney Entertainment and ESPN Product & Technology | Product Mgr II, Subscriber Data | 🟢 Application Received |
 | [[028 Disney - Forward Deployed Product Engineer\|028]] | The Walt Disney Company (Corporate) | Forward Deployed Product Engineer | 🟢 Application Received |
 | [[029 Disney - Technical Program Manager\|029]] | The Walt Disney Company (Corporate) | Technical Program Manager | 🟢 Application Received |
+| [[030 Formlabs - Senior Advanced Manufacturing Manager\|030]] | Formlabs | Senior Advanced Manufacturing Manager | 🟢 Application Received |
 
 ### Before the tracker
 

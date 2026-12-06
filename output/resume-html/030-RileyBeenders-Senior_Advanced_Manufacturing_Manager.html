@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Riley Beenders - Formlabs Senior Advanced Manufacturing Manager Resume</title>
+  <style>
+    /* Source for 1.ApplicationsUsed/030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf (application 030, 2 pages: experience, then Selected Projects with Education).
+       Print with .claude/skills/create-custom-resume-pdf/scripts/print-resume.mjs; --m scales every gap on page 1, --mp every gap on page 2 (forced break). */
+    :root { --m: 1.06; --mp: 1.22; }
+    .page2 { --m: var(--mp); }
+    @page { size: Letter portrait; margin: 0.46in 0.50in 0.42in; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #ffffff; }
+    body {
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.55pt;
+      line-height: 1.19;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a {
+      color: #0b57d0;
+      text-decoration: underline;
+      text-decoration-thickness: 0.6pt;
+      text-underline-offset: 1.1pt;
+    }
+    header { margin: 0 0 calc(8.5pt * var(--m)); }
+    h1 { margin: 0; color: #102a43; font-size: 24pt; line-height: 1; letter-spacing: 0.15pt; }
+    .tagline {
+      margin-top: 3.5pt; color: #334e68; font-size: 10pt; font-weight: 700;
+      letter-spacing: 0.4pt; text-transform: uppercase;
+    }
+    .contact {
+      display: flex; flex-wrap: wrap; gap: 2pt 3.5pt; margin-top: 5pt;
+      color: #3f4852; font-size: 7.9pt; line-height: 1.1;
+    }
+    .contact span:not(:last-child)::after { content: "|"; margin-left: 3.5pt; color: #9aa5b1; }
+    h2 {
+      margin: calc(8.7pt * var(--m)) 0 calc(4.2pt * var(--m));
+      padding-bottom: 2pt;
+      border-bottom: 0.65pt solid #8ea3b5;
+      color: #102a43; font-size: 10pt; line-height: 1; letter-spacing: 0.5pt;
+      text-transform: uppercase;
+      break-after: avoid;
+    }
+    p { margin: 0; }
+    .summary { line-height: 1.22; }
+    .skill-line { margin: calc(2.2pt * var(--m)) 0; line-height: 1.19; }
+    .skill-line strong { color: #243b53; }
+    .prior-job {
+      margin-top: calc(6pt * var(--m));
+      padding-top: calc(5pt * var(--m));
+      border-top: 0.5pt solid #d3dde5;
+    }
+    .job-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12pt;
+      color: #111111; font-size: 9.85pt; line-height: 1.08;
+      break-after: avoid;
+    }
+    .job-head .company { font-weight: 700; }
+    .job-head .location { color: #52606d; font-weight: 400; }
+    .job-head .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .role-line {
+      display: flex; justify-content: space-between; gap: 12pt;
+      margin-top: calc(2.2pt * var(--m));
+      color: #334e68; font-size: 8.9pt; font-style: italic; line-height: 1.14;
+      break-after: avoid;
+    }
+    .role-line .dates { color: #52606d; font-style: normal; font-size: 8.85pt; white-space: nowrap; }
+    .role-line.sub { margin-top: calc(4pt * var(--m)); }
+    .context { margin-top: calc(1.5pt * var(--m)); color: #52606d; font-size: 8.6pt; line-height: 1.14; break-after: avoid; }
+    ul { margin: calc(4pt * var(--m)) 0 0 14pt; padding: 0; }
+    li { margin: 0 0 calc(2.8pt * var(--m)) 0; padding-left: 1.2pt; line-height: 1.17; break-inside: avoid; }
+    .compact-role { margin: 0 0 calc(3pt * var(--m)); font-size: 9.1pt; line-height: 1.19; break-inside: avoid; }
+    .compact-role strong { color: #1f2933; }
+    .compact-role .dates { color: #52606d; white-space: nowrap; }
+    .education-row { display: flex; justify-content: space-between; gap: 12pt; line-height: 1.16; }
+    .education-row .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .cert-list { margin: calc(3pt * var(--m)) 0 0 0; padding: 0; list-style: none; }
+    .cert-list li { display: flex; justify-content: space-between; gap: 12pt; margin: 0 0 calc(1.6pt * var(--m)); padding: 0; font-size: 9pt; line-height: 1.18; }
+    .cert-list .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .keep { break-inside: avoid; }
+
+    /* Page 2: Selected Projects and Education; .page2 remaps --m to --mp. */
+    .page2 { break-before: page; }
+    .page2 > section:first-child h2 { margin-top: 0; }
+    .project { break-inside: avoid; }
+    .project + .project {
+      margin-top: calc(6pt * var(--m));
+      padding-top: calc(5pt * var(--m));
+      border-top: 0.5pt solid #d3dde5;
+    }
+    .project .problem { margin-top: calc(2.4pt * var(--m)); line-height: 1.19; }
+    .project .problem strong { color: #243b53; }
+    .project ul { margin-top: calc(3pt * var(--m)); }
+    .project li { margin-bottom: calc(2.6pt * var(--m)); }
+
+
+    /* Screen-only extras for the interactive HTML resume; never printed. */
+    .web-only { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Riley Beenders</h1>
+    <div class="tagline">Engineering Lead: Product Development, Manufacturing, and Automation</div>
+    <div class="contact" aria-label="Contact information">
+      <span>Bethlehem, PA</span>
+      <span>Open to relocation (Somerville, MA)</span>
+      <span><a href="tel:+14845234431">(484) 523-4431</a></span>
+      <span><a href="mailto:rileybeenders@gmail.com">rileybeenders@gmail.com</a></span>
+      <span><a href="https://rileybeenders.com">rileybeenders.com</a></span>
+      <span><a href="https://linkedin.com/in/riley-beenders">linkedin.com/in/riley-beenders</a></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">Engineering lead who takes electromechanical products, 3D printers among them, from first design through production, commercialization, and field support. Traces a production or field failure to its root cause, sees the corrective action through, and builds the process controls that keep it from coming back.</p>
+    </section>
+
+    <section>
+      <h2>Core Expertise</h2>
+      <p class="skill-line"><strong>Manufacturing &amp; NPI:</strong> Product development and commercialization; new product introduction (NPI); Design for Manufacturing (DFM); Design for Assembly (DFA); process development; production workflow optimization; sheet metal and fixture and tooling design; engineering documentation and BOM control; FDM, FGF, MJF, and SLS design</p>
+      <p class="skill-line"><strong>Quality &amp; Problem Solving:</strong> Root cause investigation and corrective action; Geometric Dimensioning &amp; Tolerancing (GD&amp;T); in-line measurement and tolerance checks; data logging and process analysis; risk analysis; product safety and regulatory compliance</p>
+      <p class="skill-line"><strong>Leadership &amp; Suppliers:</strong> Design reviews and technical direction; hiring; overseas manufacturer and vendor communication; cost negotiation; worldwide project collaboration; project budgets and unit cost; Microsoft Dynamics 365 Business Central</p>
+      <p class="skill-line"><strong>Design &amp; Tools:</strong> SolidWorks; Siemens NX; CATIA; Autodesk Inventor; Fusion 360; electrical layout and schematic design; linear motors and servo motion; Python; SQLite; MATLAB; LabVIEW; Siemens PLCs; Allen Bradley PLCs; Duet3D controllers</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <article class="job">
+        <div class="job-head">
+          <div><span class="company">Proteor / Proteor Printing Solutions</span> <span class="location">| Coplay, PA</span></div>
+          <div class="dates">January 2025 - Present</div>
+        </div>
+        <p class="role-line"><span>Lead, Research &amp; Development Engineer</span></p>
+        <p class="context">Proteor acquired Filament Innovations in January 2025, and the CTO role below continued as Lead R&amp;D Engineer.</p>
+        <ul>
+          <li>Hire and direct engineering staff, acting as Hiring Manager with the final hiring decision, running design reviews, and setting day-to-day technical direction.</li>
+          <li>Work daily with overseas manufacturers across time zones, mostly outside shop hours, and joined video calls early in the linear-motor integration to connect their hardware with ours.</li>
+          <li>Cut a part's material use by 16.2% and its vendor-quoted price per part by 21.29% at a quantity of 200 by reworking a solid MJF design into an organic structure with AI-assisted tools.</li>
+          <li>Owned the ICARUS-Lite and ICARUS-Pro through commercialization and remain the escalation point for issues beyond what support can resolve, across mechanical faults, electrical faults, and user error.</li>
+          <li>Integrated new hardware into the ICARUS-Pro to conform to EU and CE requirements, defining the I/O, wiring and testing each device myself, and testing the coordinating scripts locally before deployment.</li>
+          <li>Performed risk analysis and mitigations to EU and U.S. standards across ProteorPrint hardware and cloud products.</li>
+          <li>Led the 2026 inventory count across every item and traced its discrepancies to production orders processed without verification, then helped move the plant to a more warehouse-focused workflow.</li>
+          <li>Co-developed a custom hotend with an outside partner, improving reliability and reducing cost for the plant's materials.</li>
+          <li>Estimate and track the budget of every engineering project, build its BOMs, maintain each product's unit cost in Business Central, and present status, constraints, and budgets at Proteor's monthly USA review with global leadership.</li>
+        </ul>
+      </article>
+
+      <article class="job prior-job">
+        <div class="job-head">
+          <div><span class="company">Filament Innovations</span> <span class="location">| Whitehall, PA</span></div>
+          <div class="dates">May 2020 - January 2025</div>
+        </div>
+        <p class="context">Maker of large-format industrial printers.</p>
+        <p class="role-line sub"><span>Chief Technology Officer</span><span class="dates">January 2023 - January 2025</span></p>
+        <ul>
+          <li>Set the technology strategy and product-development pipeline while doing the mechanical, electrical, firmware, and software design hands-on.</li>
+        </ul>
+        <p class="role-line sub"><span>Lead Electro-Mechanical Engineer</span><span class="dates">June 2022 - January 2023</span></p>
+        <ul>
+          <li>Improved thermal and acoustic performance through enclosure redesign and component placement, including custom tooling with local fabricators for large-radius bends in aluminum sheet-metal panels.</li>
+        </ul>
+        <p class="role-line sub"><span>Industrial Engineer</span><span class="dates">April 2021 - June 2022</span></p>
+        <ul>
+          <li>Developed next-generation ICARUS and POSEIDON models with higher-performance components and expanded motion safety through NEMA 34 motors, planetary gearboxes, and power-failure brakes.</li>
+        </ul>
+        <p class="role-line sub"><span>Engineering Technician</span><span class="dates">May 2020 - April 2021</span></p>
+        <ul>
+          <li>Diagnosed mechanical and electrical problems during assembly and operation, improving early product reliability, and tuned and calibrated print parameters while documenting design limitations.</li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="page2">
+    <section>
+      <h2>Selected Projects</h2>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">ICARUS-Lite</span> <span class="location">| Compact industrial 3D printer, Proteor</span></div>
+          <div class="dates">February 2025 - May 2026</div>
+        </div>
+        <p class="problem"><strong>Problem:</strong> Professional users needed a compact, purpose-built printer that kept industrial capability while being easier for a new customer to install and operate.</p>
+        <ul>
+          <li>Led the design and development and owned the mechanical, electrical, and software design.</li>
+          <li>Reduced assembly time by 80% compared with previous designs by arranging the build so two to three people each work on a separate sub-assembly, completing the bulk of the wiring ahead of time, and building several units at once.</li>
+          <li>Designed a bolt-less shell with seamless chamfered geometry that keeps the POSEIDON's industrial-design language, and a plug-and-play customer workflow.</li>
+          <li>Created an IEEE-style electrical design adaptable to 120 VAC and 240 VAC input power, and completed the product changes supporting conformity with the 2006/42/EC Machinery Directive.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">ExtrusionStudio</span> <span class="location">| In-line quality control and production data system, Proteor</span></div>
+          <div class="dates">September 2025 - Present</div>
+        </div>
+        <p class="role-line"><span class="stack">Python, asyncio, Modbus TCP, SQLite, Server-Sent Events, Raspberry Pi, thermal label printing</span></p>
+        <p class="problem"><strong>Problem:</strong> Three filament extrusion lines each had a tri-axial laser gauge, and the only record of a spool's diameter was whatever an operator wrote down. The plant needed every reading captured and every spool judged against its tolerance.</p>
+        <ul>
+          <li>Made every spool traceable: each is logged under a serial, the packing bench approves, inspects, or rejects it against the gauge's figures instead of by eye with the reasons recorded on that serial, and an approved spool gets a certificate.</li>
+          <li>Added a calibration phase that times the filament from the laser to the spool, a delay of one to two minutes through the accumulator, so each reading and alarm lands on the spool it is actually wound on.</li>
+          <li>Replaced a LabVIEW proof of concept compiled once per line with one Python service that reads every line concurrently at 20 Hz, so a powered-down line never stalls the others. Live on all three lines since October 2026 with no unplanned outage during production.</li>
+          <li>Replaced full-sheet label printing with print-on-demand thermal labels, removing up to about 30% of label waste per run.</li>
+          <li>Use its production history to estimate how many spools of each material the plant can complete in a week.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">Linear Motor Development</span> <span class="location">| Shared motion architecture, Filament Innovations and Proteor</span></div>
+        </div>
+        <p class="problem"><strong>Problem:</strong> POSEIDON and ICARUS used servo-driven ballscrew assemblies that limited travel speeds on the larger printers and the opportunity to standardize service, mounts, and future performance across the product line.</p>
+        <ul>
+          <li>Researched high-speed linear motors as CTO, then converted both flagship platforms to one linear-motor architecture and validated it on the machines.</li>
+          <li>Designed universal, easily swappable mounts that reduce support complexity and make future scaling easier.</li>
+          <li>Raised travel-move speed to roughly 6.7 times what the ballscrew drives allowed.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">Modular CAN-Bus Controls Architecture</span> <span class="location">| Filament Innovations</span></div>
+        </div>
+        <p class="problem"><strong>Problem:</strong> Larger machine designs required cleaner wiring, easier debugging, faster assembly, and better separation between electrical build work and final machine integration.</p>
+        <ul>
+          <li>Removed a manufacturing bottleneck with self-contained electronics enclosures that are assembled and tested on their own, then installed in minutes.</li>
+          <li>Connected multiple control boards over CAN bus, and coordinated custom harnesses, cut panels, and hardware improvements with vendors.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">Gen3 POSEIDON</span> <span class="location">| Production redesign of the flagship large-format printer, Filament Innovations</span></div>
+        </div>
+        <ul>
+          <li>Led the mechanical, electrical, firmware, and system-level design and the launch, combining a 1 m³ build volume, filament-and-pellet dual extrusion, and industrial-servo XY motion on a custom gantry.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="job-head">
+          <div><span class="company">THE KRAKEN</span> <span class="location">| Custom 1 x 2 x 1.5 m hybrid gantry printer, Filament Innovations</span></div>
+        </div>
+        <ul>
+          <li>Delivered a one-off pellet-and-filament machine for a client producing the world's largest 3D-printed statue, carrying it from CAD, a scalable BOM, and sourcing through fabrication, assembly, and firmware tuning to customer support and operator training.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="keep">
+      <h2>Education &amp; Certifications</h2>
+      <div class="education-row">
+        <p><strong>Penn State University</strong> | B.S., Electro-Mechanical Engineering</p>
+        <p class="dates">December 2024</p>
+      </div>
+      <ul class="cert-list">
+        <li><span>Lean Six Sigma Yellow Belt, Educate 360</span><span class="dates">2025</span></li>
+        <li><span>Certificate in Engineering Design and Tools, Penn State University</span><span class="dates">2023</span></li>
+        <li><span>Mechanical Engineering Certificate, Lafayette College</span><span class="dates">2019</span></li>
+      </ul>
+    </section>
+    </div>
+  </main>
+</body>
+</html>
