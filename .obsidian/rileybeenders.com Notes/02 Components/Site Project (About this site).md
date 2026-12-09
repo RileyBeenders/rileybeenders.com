@@ -111,7 +111,7 @@ The shape is `types/about-site.ts` → `AboutSiteData`: `meta`, `hero { title, t
 As of 2026-12-09:
 
 - **The timeline** holds 29 entries: 28 past (the last, "The timeline keeps itself", 2026-12-04, `8f69481`), none present, and 1 planned ("contact@ inbox and the beta cut-over", moved to 2027-01 on 2026-12-08 after missing 2026-12).
-- **The six stats** read Commits 265 · Days in motion 164 · Agent skills 48 · Vault notes 56 · Applications tracked 30 · Projects queued 6.
+- **The six stats** read Commits 266 · Days in motion 164 · Agent skills 48 · Vault notes 56 · Applications tracked 30 · Projects queued 6.
 - **The second pillar** ("Skills in the repository") was brought up to date on 2026-12-08: `.claude/skills/` indexed by `CLAUDE.md` and the skill router, `create-custom-resume-pdf`, a 56-note vault, and fifteen vendored skills.
 - **The first pillar** is titled "Three designs on one data set" and ends with a paragraph on Glass Tile; the hero captions say "Home · Glass Tile · light" (and dark).
 
