@@ -578,7 +578,7 @@
       <h2>Core Expertise</h2>
       <p class="skill-line"><strong>Motion Control &amp; Automation:</strong> Fail-safe braked servo, stepper, and linear-motor motion axes; multi-board CAN-bus control architectures; Modbus TCP data acquisition; Allen-Bradley (Rockwell) PLCs; sensor and I/O integration; firmware tuning and calibration; control-system performance monitoring, data logging, and process analysis</p>
       <p class="skill-line"><strong>Electrical &amp; Mechanical Design:</strong> Electrical layout and schematic design to IEEE conventions in AutoCAD Electrical, Altium, KiCad, and Visio; wiring harnesses, interconnects, and cut-panel design; 120/240 VAC machine power; SolidWorks, Autodesk Inventor, Siemens NX, CATIA, Fusion 360; GD&amp;T; design for manufacturing and assembly (DFM/DFA); fixture and tooling design</p>
-      <p class="skill-line"><strong>Software:</strong> Python (asyncio, Starlette, SQLite, Server-Sent Events); LabVIEW; MATLAB, Simulink, and Simscape; TypeScript and JavaScript (Electron, Node.js, Next.js, React); PowerShell; Git and GitHub</p>
+      <p class="skill-line"><strong>Software:</strong> Python (asyncio, Starlette, SQLite, Server-Sent Events); LabVIEW; MATLAB, Simulink, and Simscape; TypeScript and JavaScript (Electron, Node.js, Next.js, React); PowerShell; Git, GitHub, and Azure DevOps (CI/CD pipelines, self-hosted build agents, branch policies)</p>
       <p class="skill-line"><strong>Infrastructure &amp; Systems:</strong> Raspberry Pi and Arduino; Linux (Debian) and Windows administration; Docker, Kubernetes, and Proxmox; UniFi networks with VLAN segmentation, DHCP, and DNS; Business Central ERP; BOM and unit-cost control</p>
       <p class="skill-line"><strong>Safety, Reliability &amp; Leadership:</strong> Risk and hazard analysis and mitigation to EU and U.S. machinery standards; product safety and regulatory compliance; prototype validation and acceptance testing; field troubleshooting and after-sales support; technical writing and engineering documentation; presenting to executive leadership; hiring and technical interviews; vendor communication and cost negotiation; Lean Six Sigma</p>
     </section>
@@ -587,7 +587,7 @@
       <h2>Professional Experience</h2>
       <article class="job">
         <div class="job-head">
-          <div><span class="company">Proteor / Proteor Printing Solutions</span> <span class="location">| Coplay, PA</span></div>
+          <div><span class="company">Proteor</span> <span class="location">| Coplay, PA</span></div>
           <div class="dates">January 2025 - Present</div>
         </div>
         <p class="role-line"><span>Lead, Research &amp; Development Engineer</span></p>
@@ -595,12 +595,12 @@
         <ul>
           <li>Led the design and development of ICARUS-Lite, a compact industrial machine for prosthetic and orthotic production, owning its mechanical, electrical, and software design, including custom AC heaters and a 120/240 VAC electrical system drawn to IEEE schematic conventions; cut assembly time by 80% compared to the previous design.</li>
           <li>Completed the design changes supporting conformity with the 2006/42/EC Machinery Directive; ICARUS-Lite and ICARUS-Pro are now in CE testing.</li>
-          <li>Owned ICARUS-Lite through commercialization against unit goals of 60 in 2025 and 100 in 2026, contributing to increased revenue.</li>
-          <li>Standardized POSEIDON and ICARUS on one linear-motor architecture with swappable mounts, replacing servo-driven ballscrews to cut product-to-product architectural complexity and simplify service; validated 4-micron precision at 4 m/s with a 30 kg moving mass.</li>
+          <li>Owned ICARUS-Lite and ICARUS-Pro through commercialization, and remain the top point of contact for customer support on both machines, resolving the issues that go beyond what the support team can answer.</li>
+          <li>Standardized POSEIDON and ICARUS on one linear-motor architecture with swappable mounts, replacing servo-driven ballscrews, which limited travel speed on the larger printers, to raise travel-move speed to roughly 6.7 times, cut product-to-product architectural complexity, and simplify service; validated 4-micron precision at 4 m/s with a 30 kg moving mass.</li>
           <li>Built ExtrusionStudio, the plant's measurement and labeling system for its extrusion lines (see page 3).</li>
-          <li>Provide cross-functional technical support for the product line, from troubleshooting to after-sales service, including the escalations customer support cannot resolve.</li>
           <li>Performed risk analysis and mitigations to EU and U.S. standards across ProteorPrint hardware and cloud products.</li>
-          <li>Contributed the machine requirements and integration for ProteorPrint OS with an external software partner (SimplyPrint), giving users remote operation, live video monitoring, machine-vision failure detection with AI-assisted alerts, and material, waste, and outcome metrics for analytics-driven operational decisions.</li>
+          <li>Connected every machine to the cloud for updates, more personalized customer support, and remote monitoring, viewing, and assistance off the local network, implementing and building the connection myself; integrated ProteorPrint OS with an external software partner (SimplyPrint) for live video, machine-vision failure detection with AI-assisted alerts, and material, waste, and outcome metrics.</li>
+          <li>Moved all engineering project source control, builds, and deployments to Azure DevOps in one day, with a self-hosted agent pool on the local server. Built the first CI/CD pipeline with branch policies and build validation, so every change to main is built and checked before merge and server updates run from the pipeline instead of by hand.</li>
           <li>Estimate and track the budget of every engineering project, build its BOMs, and maintain each product's unit cost; present project status, constraints, and budgets at Proteor's monthly USA review with leadership from its global locations.</li>
           <li>Managed the Coplay location's Business Central ERP implementation in five weeks: two weeks evaluating the software, then three migrating more than 2,000 items and 150+ products into the live system, reconciling inventory counts on the floor, and syncing SKUs with Proteor's global locations.</li>
           <li>Act as Hiring Manager for engineering roles, conducting technical interviews and owning final hiring decisions.</li>
@@ -713,7 +713,7 @@
         </div>
         <ul>
           <li>Problem: a PDF resume flattens every project into two lines. Built a data-driven site that reads like the resume at rest and opens into the evidence behind each line. Resume data lives in focused JSON files that the site renders, the PDFs are generated from, and a local schema-driven Studio edits, so every claim traces to real work, content edits never touch code, and the design system (paper, ink, hairline rules, switchable palettes and dark mode) stays separate from the content.</li>
-          <li>Wrote 25 repository agent skills in the Anthropic Agent Skills layout, so Claude Code or any coding agent follows the same plain-markdown procedures: a resume chain that generates, reviews, and fixes a job-targeted PDF from a posting and the site's data, a vault-sync procedure that keeps a 45-note Obsidian vault matching the code, and a GitHub Actions workflow that launches Claude Code after every push to refresh the site's stats and timeline. The site deploys continuously to Vercel, and a job-application tracker records every application and the resume it used.</li>
+          <li>Organized 33 repository agent skills in the Anthropic Agent Skills layout, so Claude Code or any coding agent follows the same plain-markdown procedures: a resume chain that generates, reviews, and fixes a job-targeted PDF from a posting and the site's data, a vault-sync procedure that keeps a 56-note Obsidian vault matching the code, and a GitHub Actions workflow that launches Claude Code after every push to refresh the site's stats and timeline. The site deploys continuously to Vercel, and a job-application tracker records every application and the resume it used.</li>
         </ul>
       </article>
 
