@@ -70,9 +70,9 @@ A bonus and/or long-term incentive units may be provided as part of the compensa
 - **Gaps:** nothing on the record establishes Unreal Engine, Perforce P4, AWS Deadline, Maya, Nuke, ToonBoom, or any graphics, animation, or virtual-production workflow, so the 5-year "high-end graphics workflows" requirement is unmet. No AWS or GCP and no Azure administration (Business Central is SaaS Microsoft operates), no Terraform, Helm, GitLab, Jenkins, Ansible, or CloudFormation, no VMware or Hyper-V, no MySQL (SQLite only), no dedicated load balancers, no Active Directory/SAML/LDAP, and no Mac OS administration. These were kept out of the resume.
 - **Fit:** a long shot on the graphics and Perforce core of the role; the resume leads with production reliability, Linux/Windows infrastructure, and automation, which is the honest overlap.
 
-### Now — Nov 7, 2026
+### Now — Dec 8, 2026
 
-Nothing has changed since the application.
+- **Azure DevOps and CI/CD added to the record (Dec 8, 2026):** a new Proteor bullet says Riley moved engineering work project source control, builds, and deployments to Azure DevOps in one day, with read-only reviewer access, a self-hosted agent pool on the local server, the first CI/CD pipeline, and branch policies and build validation on main; Azure DevOps and CI/CD Pipelines are now named skills. That partly answers "Build and operate CI/CD pipelines"; GitLab, Jenkins, Unreal Engine pipelines, Docker/Kubernetes and cloud administration are still not on the record.
 
 ---
 

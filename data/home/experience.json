@@ -75,6 +75,20 @@
         ]
       },
       {
+        "text": "Moved all engineering project source control, builds, and deployments to Azure DevOps in one day, with every repository under one organization, read-only access for reviewers, and a self-hosted agent pool on the local server. Built the first CI/CD pipeline and added branch policies and build validation, so every change to main is built and checked before merge. Server updates run from the pipeline instead of by hand.",
+        "emphasis": [
+          "Azure DevOps in one day",
+          "CI/CD pipeline",
+          "branch policies and build validation"
+        ]
+      },
+      {
+        "text": "Migrated all engineering documentation from Microsoft 365 Loop to an internally hosted documentation site.",
+        "emphasis": [
+          "internally hosted documentation site"
+        ]
+      },
+      {
         "text": "Co-developed a custom hotend with an outside partner, improving reliability and reducing cost for our materials.",
         "emphasis": [
           "custom hotend",
