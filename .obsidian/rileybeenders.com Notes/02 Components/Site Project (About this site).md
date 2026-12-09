@@ -110,8 +110,9 @@ The shape is `types/about-site.ts` → `AboutSiteData`: `meta`, `hero { title, t
 
 As of 2026-12-09:
 
-- **The timeline** holds 28 entries: 27 past (the last, "Past designs kept as a Versions gallery", 2026-11-15), none present, and 1 planned ("contact@ inbox and the beta cut-over", 2026-12-01).
-- **The six stats** read Commits 262 · Days in motion 164 · Agent skills 48 · Vault notes 56 · Applications tracked 30 · Projects queued 6.
+- **The timeline** holds 29 entries: 28 past (the last, "The timeline keeps itself", 2026-12-04, `8f69481`), none present, and 1 planned ("contact@ inbox and the beta cut-over", moved to 2027-01 on 2026-12-08 after missing 2026-12).
+- **The six stats** read Commits 265 · Days in motion 164 · Agent skills 48 · Vault notes 56 · Applications tracked 30 · Projects queued 6.
+- **The second pillar** ("Skills in the repository") was brought up to date on 2026-12-08: `.claude/skills/` indexed by `CLAUDE.md` and the skill router, `create-custom-resume-pdf`, a 56-note vault, and fifteen vendored skills.
 - **The first pillar** is titled "Three designs on one data set" and ends with a paragraph on Glass Tile; the hero captions say "Home · Glass Tile · light" (and dark).
 
 It is edited in the Studio under **About this site**. The rail group is "About this site" → `/projects/rileybeenders-com`, holding the `aboutSite` and `moreInfo` keys, the latter relabelled **Application tracker**. `StudioLink` on this page opens `#aboutSite`. It is refreshed by the `site-timeline-sync` procedure, locally on request and unattended after every push to `main` by `.github/workflows/site-timeline-sync.yml` (see [[Repository Agent Skills]]).

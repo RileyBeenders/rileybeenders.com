@@ -48,6 +48,8 @@
       "Git Version Control",
       "Azure DevOps",
       "CI/CD Pipelines",
+      "Azure Pipelines",
+      "Branch Policies and Build Validation",
       "Visual Studio Code",
       "Macros",
       "Workflow Automation"
@@ -113,6 +115,8 @@
       "Docker and Containerized Applications",
       "Virtual Machine and Container Management",
       "Windows/Linux Systems Administration",
+      "Azure DevOps Administration",
+      "Self-Hosted Build Agents",
       "Reverse Proxy and Firewall Routing",
       "DNS and Subdomain Configuration",
       "Domain-Based Application Access",

@@ -101,7 +101,7 @@
     "stats": [
       {
         "label": "Commits",
-        "value": 264,
+        "value": 265,
         "note": "on main and its version branches"
       },
       {
@@ -560,7 +560,20 @@
         "deletions": 0
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-04",
+        "era": "past",
+        "hash": "8f69481",
+        "title": "The timeline keeps itself",
+        "summary": "The workflow that refreshes this page after every push to main now runs end to end: the push re-launches it as a dispatched run so Claude Code can start, and its commit goes out on the job's own token so it never triggers itself. Every push since has ended with a bot commit that keeps the stats current.",
+        "tags": [
+          "agents"
+        ],
+        "files": 2,
+        "insertions": 7,
+        "deletions": 1
+      },
+      {
+        "date": "2027-01-01",
         "era": "future",
         "title": "contact@ inbox and the beta cut-over",
         "summary": "The message form's inbox goes live on the contact@ address, and the redesign, running first at beta.rileybeenders.com, replaces the main site.",
@@ -585,9 +598,9 @@
       {
         "title": "Skills in the repository",
         "body": [
-          "Standing instructions for any AI coding agent live in .agents/ as plain markdown, one folder per procedure, routed by a README. custom-resume builds a job-targeted PDF from a posting and the site's data. vault-sync keeps an Obsidian vault of 35 notes matching the code in the same session as any change. sync-charts keeps the application tracker identical in two places.",
-          "Fourteen generic frontend-design skills are vendored in with a lock file so drift upstream is detectable, and registered as first-class Claude Code skills. One of them, impeccable, reads the repository's own PRODUCT.md and DESIGN.md and is the design critic every visual change now answers to.",
-          "The newest three, motion-design, motion-fluidity, and motion-layout, were distilled from the svelte-bits component library and translated into this site's system: numeric subtlety thresholds, a rated catalog of every effect, and copy-ready recipes. This entry is their first use."
+          "Standing instructions for any AI coding agent live in .claude/skills/ as plain markdown, one folder per procedure, indexed by CLAUDE.md and ranked per request by a skill router. create-custom-resume-pdf builds a job-targeted PDF from a posting and the site's data. vault-sync keeps an Obsidian vault of 56 notes matching the code in the same session as any change. sync-charts keeps the application tracker identical in two places.",
+          "Fifteen generic frontend-design skills are vendored in with a lock file so drift upstream is detectable, and registered as first-class Claude Code skills. One of them, impeccable, reads the repository's own PRODUCT.md and DESIGN.md and is the design critic every visual change now answers to.",
+          "Three of them, motion-design, motion-fluidity, and motion-layout, were distilled from the svelte-bits component library and translated into this site's system: numeric subtlety thresholds, a rated catalog of every effect, and copy-ready recipes. This entry is their first use."
         ],
         "screenshotId": "studio"
       },
