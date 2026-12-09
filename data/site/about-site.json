@@ -101,12 +101,12 @@
     "stats": [
       {
         "label": "Commits",
-        "value": 260,
+        "value": 262,
         "note": "on main and its version branches"
       },
       {
         "label": "Days in motion",
-        "value": 161,
+        "value": 164,
         "note": "since the first commit"
       },
       {
