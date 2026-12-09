@@ -101,7 +101,7 @@
     "stats": [
       {
         "label": "Commits",
-        "value": 270,
+        "value": 273,
         "note": "on main and its version branches"
       },
       {
@@ -570,6 +570,19 @@
         ],
         "files": 2,
         "insertions": 7,
+        "deletions": 1
+      },
+      {
+        "date": "2026-12-08",
+        "era": "past",
+        "hash": "cbd3763",
+        "title": "Main resume gets its own folder",
+        "summary": "The generic resume, PDF and HTML, moves to .resume/ as its one home and is republished from the data: Azure DevOps CI/CD work and skills, the linear-motor speed result, and the cloud connection join it, and the unit goals leave it.",
+        "tags": [
+          "content"
+        ],
+        "files": 2,
+        "insertions": 1,
         "deletions": 1
       },
       {
