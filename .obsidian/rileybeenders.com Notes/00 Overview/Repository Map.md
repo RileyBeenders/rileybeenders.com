@@ -25,7 +25,7 @@ CLAUDE.md                      # routing index for the agent skills + the Next.j
     skill-router/              # registry.json + scripts/route.mjs (--check)
     impeccable/ + the rest     # vendored: the design entry point, the taste-skill set, web-design-guidelines, the added generic skills
 
-.DefaultResume/                # Riley's working copy of the main resume pair, RileyBeenders_Resume_26342.html|.pdf (copied to public/resume/)
+.resume/                # Riley's working copy of the main resume pair, RileyBeenders_Resume_26342.html|.pdf (copied to public/resume/)
 .github/
   workflows/site-timeline-sync.yml   # after every push to main: Claude Code runs site-timeline-sync, the workflow validates + commits the result
 

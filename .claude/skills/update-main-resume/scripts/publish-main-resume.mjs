@@ -8,7 +8,7 @@
 // --name-only prints that name and exits. --date overrides today (local time).
 //
 // Publishing:
-//   1. copies the pair into .DefaultResume/<name>.pdf|.html (Riley's working copy),
+//   1. copies the pair into .resume/<name>.pdf|.html (Riley's working copy),
 //   2. copies the pair into public/resume/<name>.pdf|.html (what the site serves),
 //   3. removes every other RileyBeenders_Resume_*.pdf|.html from both folders, so each holds one pair,
 //   4. points data/header.json resumeHtmlPath (what Download PDF opens) and resumePdfPath
@@ -22,7 +22,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const MANIFEST = path.join(ROOT, "ResumeBuilder/main-resume/manifest.json");
 const HEADER = path.join(ROOT, "data/header.json");
-const WORKING = path.join(ROOT, ".DefaultResume");
+const WORKING = path.join(ROOT, ".resume");
 const PUBLIC = path.join(ROOT, "public/resume");
 const PREFIX = "RileyBeenders_Resume_";
 
@@ -99,6 +99,6 @@ Object.assign(manifest, {
 });
 writeFileSync(MANIFEST, `${JSON.stringify(manifest, null, 2)}\n`);
 
-console.log(`published .DefaultResume/${name}.{pdf,html} and public/resume/${name}.{pdf,html}`);
+console.log(`published .resume/${name}.{pdf,html} and public/resume/${name}.{pdf,html}`);
 console.log(`data/header.json resumeHtmlPath -> ${header.resumeHtmlPath}, resumePdfPath -> ${header.resumePdfPath}`);
 console.log(`manifest: reviewedThrough ${head}, updated ${isoDate}`);

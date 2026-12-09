@@ -1,6 +1,6 @@
 ---
 name: update-main-resume
-description: Refresh Riley Beenders' main resume, the HTML + PDF pair in .DefaultResume/ that the home page's Download PDF button opens. Finds what changed in data/**/*.json (and in reviewed tailored resumes) since the main resume was last built, picks the resume-worthy findings, asks Riley which to apply, rebuilds the PDF with create-custom-resume-pdf's scripts and the interactive HTML with create-custom-resume-html's, verifies both, and publishes them as RileyBeenders_Resume_<YY><DDD> (year + day of year) to .DefaultResume/ and public/resume/. Use on /update-main-resume, "update / refresh / rebuild the main resume", "update the default PDF", "update the Download PDF resume", or after new experience, projects, certifications, or career Q&A answers land in data/.
+description: Refresh Riley Beenders' main resume, the HTML + PDF pair in .resume/ that the home page's Download PDF button opens. Finds what changed in data/**/*.json (and in reviewed tailored resumes) since the main resume was last built, picks the resume-worthy findings, asks Riley which to apply, rebuilds the PDF with create-custom-resume-pdf's scripts and the interactive HTML with create-custom-resume-html's, verifies both, and publishes them as RileyBeenders_Resume_<YY><DDD> (year + day of year) to .resume/ and public/resume/. Use on /update-main-resume, "update / refresh / rebuild the main resume", "update the default PDF", "update the Download PDF resume", or after new experience, projects, certifications, or career Q&A answers land in data/.
 argument-hint: "[--since <commit>]"
 ---
 
@@ -14,7 +14,7 @@ The main resume is the general, untailored resume anyone gets from the home page
 | --- | --- |
 | Print source (edit this) | `ResumeBuilder/main-resume/main-resume.html` |
 | Build record | `ResumeBuilder/main-resume/manifest.json` (`name`, `pages`, `spacingMultiplier`, `reviewedThrough` commit, `updated` date) |
-| Riley's working pair | `.DefaultResume/<name>.pdf` and `.DefaultResume/<name>.html`, the only files there |
+| Riley's working pair | `.resume/<name>.pdf` and `.resume/<name>.html`, the only files there. `.resume/` is the one home for the up-to-date generic (untailored) resume, PDF and HTML, since 2026-12-08 (it was `.DefaultResume/`); tailored resumes never go here |
 | Published pair | `public/resume/<name>.pdf` and `.html`, identical copies |
 | What the button opens | `data/header.json` → `resumeHtmlPath`, in a new tab |
 | Old link | `/api/resume-pdf` redirects to `resumePdfPath` (the PDF) |
@@ -35,7 +35,7 @@ It diffs the resume-relevant data files (`data/header.json`, `data/home/{summary
 
 Then read `main-resume.html` in full, and also check for drift the diff cannot show:
 
-- The published pair against the source: the text of `.DefaultResume/<manifest.name>.pdf` should match a fresh print of `main-resume.html`. If Riley replaced the pair by hand (for example with a tailored resume's files), list every line that differs as an Update or Remove finding, and flag posting-specific text such as a relocation city list first.
+- The published pair against the source: the text of `.resume/<manifest.name>.pdf` should match a fresh print of `main-resume.html`. If Riley replaced the pair by hand (for example with a tailored resume's files), list every line that differs as an Update or Remove finding, and flag posting-specific text such as a relocation city list first.
 
 - Counts quoted on the page against the repo today (`node scripts/site-stats.mjs` for skills, notes, commits).
 - "Present" roles and projects that have since ended, and `openToRelocation` in `data/header.json` (the contact row says "Open to relocation" only while it is `true`, with no city list).
@@ -73,7 +73,7 @@ Apply only what Riley picks; reword on request. Do not start editing before the 
 
 ## 4. Build
 
-Work in a scratch folder; nothing reaches `.DefaultResume/` or `public/` until step 5.
+Work in a scratch folder; nothing reaches `.resume/` or `public/` until step 5.
 
 1. Edit `ResumeBuilder/main-resume/main-resume.html`. Change content only; leave the stylesheet alone unless Riley asks. Screen-only extras (`<details class="web-only more">` bullet details, case-study links) follow the `create-custom-resume-html` rules for them and must trace to data like any bullet.
 2. **PDF** (the `create-custom-resume-pdf` scripts). Print and validate with the manifest's page count, then look at every render:
@@ -100,7 +100,7 @@ Work in a scratch folder; nothing reaches `.DefaultResume/` or `public/` until s
 node .claude/skills/update-main-resume/scripts/publish-main-resume.mjs <scratch>/main-resume.pdf <scratch>/main-resume.html --pages <N> --m <multiplier>
 ```
 
-It names the pair `RileyBeenders_Resume_<YY><DDD>` for today, copies it into `.DefaultResume/` and `public/resume/`, deletes every older `RileyBeenders_Resume_*` pair from both folders (git keeps the history), points `data/header.json` `resumeHtmlPath` and `resumePdfPath` at the new public files, and updates `manifest.json` (`name`, `reviewedThrough` = HEAD, `updated` = today). Pass `--date YYYY-MM-DD` only to reproduce a past build's name. A running Studio caches data files until it restarts, so tell Riley to restart it if it is open.
+It names the pair `RileyBeenders_Resume_<YY><DDD>` for today, copies it into `.resume/` and `public/resume/`, deletes every older `RileyBeenders_Resume_*` pair from both folders (git keeps the history), points `data/header.json` `resumeHtmlPath` and `resumePdfPath` at the new public files, and updates `manifest.json` (`name`, `reviewedThrough` = HEAD, `updated` = today). Pass `--date YYYY-MM-DD` only to reproduce a past build's name. A running Studio caches data files until it restarts, so tell Riley to restart it if it is open.
 
 ## 6. Verify on the site
 

@@ -125,7 +125,7 @@ See [[Project Catalog and Dialog]].
 
 Two unrelated resume systems; don't conflate them:
 
-1. **The main resume.** A static HTML + PDF pair in `public/resume/` (copied from `.DefaultResume/`), built from `ResumeBuilder/main-resume/main-resume.html` by the `update-main-resume` skill. The Download PDF button opens the HTML (`header.json` `resumeHtmlPath`) in a new tab, and its Print / PDF button saves the file. `/api/resume-pdf` redirects to the PDF (`resumePdfPath`). It changes only when that skill runs.
+1. **The main resume.** A static HTML + PDF pair in `public/resume/` (copied from `.resume/`), built from `ResumeBuilder/main-resume/main-resume.html` by the `update-main-resume` skill. The Download PDF button opens the HTML (`header.json` `resumeHtmlPath`) in a new tab, and its Print / PDF button saves the file. `/api/resume-pdf` redirects to the PDF (`resumePdfPath`). It changes only when that skill runs.
 2. **Hand-tuned, per application.** The PDFs (and, since 2026-11-07, matching HTML resumes) in `1.ApplicationsUsed/` and `output/pdf/`. They are produced by invoking `create-custom-resume-pdf` / `create-custom-resume-html` against a specific posting in `2.JobsApplliedTo/`, using the same HTML layout and print scripts as the main resume, tailored per job.
 
 Full detail in [[Resume PDF Pipeline]] and [[Job Application Tracker]].
