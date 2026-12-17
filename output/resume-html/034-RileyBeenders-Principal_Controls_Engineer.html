@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Riley Beenders - Resume</title>
+  <style>
+    /* Regular resume layout (from main-resume.html), content from the Principal Controls Engineer PDF only. */
+    :root { --m: 0.65; }
+    @page { size: Letter portrait; margin: 0.38in 0.45in 0.34in; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #ffffff; }
+    body {
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.55pt;
+      line-height: 1.19;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a {
+      color: #0b57d0;
+      text-decoration: underline;
+      text-decoration-thickness: 0.6pt;
+      text-underline-offset: 1.1pt;
+    }
+    header { margin: 0 0 calc(8.5pt * var(--m)); }
+    h1 { margin: 0; color: #102a43; font-size: 24pt; line-height: 1; letter-spacing: 0.15pt; }
+    .tagline {
+      margin-top: 3.5pt; color: #334e68; font-size: 10pt; font-weight: 700;
+      letter-spacing: 0.4pt; text-transform: uppercase;
+    }
+    .contact {
+      display: flex; flex-wrap: wrap; gap: 2pt 3.5pt; margin-top: 5pt;
+      color: #3f4852; font-size: 7.9pt; line-height: 1.1;
+    }
+    .contact + .contact { margin-top: 2pt; }
+    .contact span:not(:last-child)::after { content: "|"; margin-left: 3.5pt; color: #9aa5b1; }
+    h2 {
+      margin: calc(8.7pt * var(--m)) 0 calc(4.2pt * var(--m));
+      padding-bottom: 2pt;
+      border-bottom: 0.65pt solid #8ea3b5;
+      color: #102a43; font-size: 10pt; line-height: 1; letter-spacing: 0.5pt;
+      text-transform: uppercase;
+      break-after: avoid;
+    }
+    .page-break { break-before: page; }
+    .page-break h2 { margin-top: 0; }
+    p { margin: 0; }
+    .summary { line-height: 1.22; }
+    .skill-line { margin: calc(2.2pt * var(--m)) 0; line-height: 1.19; }
+    .skill-line strong { color: #243b53; }
+    .prior-job {
+      margin-top: calc(6pt * var(--m));
+      padding-top: calc(5pt * var(--m));
+      border-top: 0.5pt solid #d3dde5;
+    }
+    .job-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12pt;
+      color: #111111; font-size: 9.85pt; line-height: 1.08;
+      break-after: avoid;
+    }
+    .job-head .company { font-weight: 700; }
+    .job-head .location { color: #52606d; font-weight: 400; }
+    .job-head .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .role-line {
+      display: flex; justify-content: space-between; gap: 12pt;
+      margin-top: calc(2.2pt * var(--m));
+      color: #334e68; font-size: 8.9pt; font-style: italic; line-height: 1.14;
+      break-after: avoid;
+    }
+    .role-line .dates { color: #52606d; font-style: normal; font-size: 8.85pt; white-space: nowrap; }
+    .role-line.sub { margin-top: calc(4pt * var(--m)); }
+    .context { margin-top: calc(1.5pt * var(--m)); color: #52606d; font-size: 8.6pt; line-height: 1.14; }
+    ul { margin: calc(4pt * var(--m)) 0 0 14pt; padding: 0; }
+    li { margin: 0 0 calc(2.8pt * var(--m)) 0; padding-left: 1.2pt; line-height: 1.17; break-inside: avoid; }
+    .project + .project { margin-top: calc(6pt * var(--m)); padding-top: calc(5pt * var(--m)); border-top: 0.5pt solid #d3dde5; }
+    .project .head { break-inside: avoid; }
+    .project .stack { color: #52606d; font-size: 8.6pt; }
+    .project.small ul { margin-top: calc(2.5pt * var(--m)); }
+    .compact-role { margin: 0 0 calc(3pt * var(--m)); font-size: 9.1pt; line-height: 1.19; break-inside: avoid; }
+    .compact-role strong { color: #1f2933; }
+    .compact-role .dates { color: #52606d; white-space: nowrap; }
+    .education-row { display: flex; justify-content: space-between; gap: 12pt; line-height: 1.16; }
+    .education-row .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .cert-list { margin: calc(3pt * var(--m)) 0 0 0; padding: 0; list-style: none; }
+    .cert-list li { display: flex; justify-content: space-between; gap: 12pt; margin: 0 0 calc(1.6pt * var(--m)); padding: 0; font-size: 9pt; line-height: 1.18; }
+    .cert-list .dates { color: #52606d; font-size: 8.85pt; white-space: nowrap; }
+    .keep { break-inside: avoid; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Riley Beenders</h1>
+    <div class="tagline">R&amp;D, Electro-Mechanical and Automation Engineer</div>
+    <div class="contact" aria-label="Contact information">
+      <span>Bethlehem, PA</span>
+      <span>Open to relocation</span>
+      <span><a href="tel:+14845234431">(484) 523-4431</a></span>
+      <span><a href="mailto:rileybeenders@gmail.com">rileybeenders@gmail.com</a></span>
+    </div>
+    <div class="contact" aria-label="Links">
+      <span>Portfolio: <a href="https://www.rileybeenders.com">www.rileybeenders.com</a></span>
+      <span><a href="https://linkedin.com/in/riley-beenders">linkedin.com/in/riley-beenders</a></span>
+      <span><a href="https://github.com/RileyBeenders">github.com/RileyBeenders</a></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">Electromechanical and controls engineer who owns industrial machines end to end, from control system architecture, electrical design, firmware, and software through acceptance testing and field support. Applies risk and hazard analysis to EU and U.S. machinery standards, with fail-safe braked motion axes, PLC-based data acquisition, and schematic-driven design. Working in manufacturing since May 2020, advancing from the assembly floor to leading research and development.</p>
+    </section>
+
+    <section>
+      <h2>Core Expertise</h2>
+      <p class="skill-line"><strong>Controls &amp; Safety:</strong> Allen-Bradley (Rockwell) PLCs; fail-safe braked servo, stepper, and linear-motor axes; multi-board CAN-bus architectures; Modbus TCP; sensor and I/O integration; risk and hazard analysis and mitigation to EU and U.S. machinery standards; prototype validation and acceptance testing; field troubleshooting.</p>
+      <p class="skill-line"><strong>Electrical &amp; Documentation:</strong> schematics to IEEE conventions in AutoCAD Electrical, Altium, KiCad, and Visio; wiring harnesses and interconnects; 120/240 VAC machine power; SolidWorks, Inventor, Siemens NX, CATIA, Fusion 360; GD&amp;T; technical writing and engineering documentation.</p>
+      <p class="skill-line"><strong>Software &amp; Networking:</strong> Python, LabVIEW, MATLAB/Simulink/Simscape, TypeScript/JavaScript, PowerShell; Git, Azure DevOps CI/CD; UniFi networks with VLAN segmentation, DHCP, and DNS; Linux and Windows administration.</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <article class="job">
+        <div class="job-head">
+          <div><span class="company">Proteor</span> <span class="location">| Coplay, PA</span></div>
+          <div class="dates">Jan 2025 – Present</div>
+        </div>
+        <p class="role-line"><span>Lead, Research &amp; Development Engineer</span></p>
+        <p class="context">Proteor acquired Filament Innovations in January 2025; the CTO role expanded under this title.</p>
+        <ul>
+          <li>Led design and development of ICARUS-Lite, owning its mechanical, electrical, and software design, including custom AC heaters and a 120/240 VAC electrical system drawn to IEEE schematic conventions; cut assembly time by 80%.</li>
+          <li>Completed the design changes supporting conformity with the 2006/42/EC Machinery Directive; ICARUS-Lite and ICARUS-Pro are now in CE testing. Performed risk analysis and mitigations to EU and U.S. standards across ProteorPrint hardware and cloud products.</li>
+          <li>Standardized POSEIDON and ICARUS on one linear-motor architecture, raising travel-move speed roughly 6.7 times and simplifying service; validated 4-micron precision at 4 m/s with a 30 kg moving mass.</li>
+          <li>Built ExtrusionStudio, live on all three extrusion lines since October 2026: reads each line's PLC over Modbus TCP at 20 Hz with tolerance-band alarms, an approve / inspect / reject workflow, and per-spool traceability (serial, QR label, certificate).</li>
+          <li>Owned ICARUS-Lite and ICARUS-Pro through commercialization; remain the top point of contact for customer support, resolving the issues that go beyond what the support team can answer.</li>
+          <li>Connected every machine to the cloud for updates and remote monitoring and assistance off the local network. Act as Hiring Manager for engineering roles, conducting technical interviews and owning final hiring decisions.</li>
+        </ul>
+      </article>
+      <article class="job prior-job">
+        <div class="job-head">
+          <div><span class="company">Filament Innovations</span> <span class="location">| Whitehall, PA</span></div>
+          <div class="dates">May 2020 – Jan 2025</div>
+        </div>
+        <p class="role-line sub"><span>Chief Technology Officer</span><span class="dates">2023 – 2025</span></p>
+        <ul>
+          <li>Oversaw the product-development pipeline, IT infrastructure, and technology strategy while hands-on in mechanical, electrical, firmware, and software systems; led design and launch of Gen3 POSEIDON; replaced a consumer mesh network with a centrally managed, VLAN-segmented UniFi network, reducing IP conflicts and downtime.</li>
+        </ul>
+        <p class="role-line sub"><span>Lead Electro-Mechanical Engineer</span><span class="dates">2022 – 2023</span></p>
+        <ul>
+          <li>Integrated a multi-board CAN-bus control architecture that simplified wiring and debugging; built independently testable electronics enclosures that removed a manufacturing bottleneck.</li>
+        </ul>
+        <p class="role-line sub"><span>Industrial Engineer</span><span class="dates">2021 – 2022</span></p>
+        <ul>
+          <li>Expanded motion safety with NEMA 34 motors, planetary gearboxes, and power-failure brakes; designed THE KRAKEN hybrid gantry machine and released Kratos.</li>
+        </ul>
+        <p class="role-line sub"><span>Engineering Technician</span><span class="dates">2020 – 2021</span></p>
+        <ul>
+          <li>Diagnosed mechanical and electrical problems during assembly and operation; tuned and calibrated machine parameters.</li>
+        </ul>
+      </article>
+      <article class="job prior-job">
+        <div class="job-head">
+          <div><span class="company">Blue Mountain Ski Resort</span> <span class="location">| Palmerton, PA</span></div>
+          <div class="dates">Nov 2019 – Jan 2021</div>
+        </div>
+        <p class="role-line"><span>Ski Lift Operator</span></p>
+        <ul>
+          <li>Performed motor and control safety checks on passenger ski lifts, supported the maintenance team during lift breakdowns, and operated the lifts for thousands of guests.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="keep">
+      <h2>Education &amp; Certifications</h2>
+      <div class="education-row">
+        <p><strong>Penn State University</strong> | B.S., Electromechanical Engineering</p>
+        <p class="dates">Dec 2024</p>
+      </div>
+      <p class="compact-role">Certificate in Engineering Design and Tools, Penn State (2023) | Mechanical Engineering Certificate, Lafayette College (2019) | Lean Six Sigma Yellow Belt, Educate 360 (2025)</p>
+    </section>
+  </main>
+</body>
+</html>
