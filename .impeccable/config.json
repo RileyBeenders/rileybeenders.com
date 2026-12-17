@@ -65,6 +65,33 @@
         ],
         "createdAt": "2026-12-17T02:23:57.827Z",
         "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "output/resume-html/033-RileyBeenders-Product_Owner-Cover_Letter.html"
+        ],
+        "createdAt": "2026-12-17T02:41:27.083Z",
+        "reason": "agent: Letter-size print cover letter in the house Arial style shared with the resumes; not web UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "arial",
+        "files": [
+          "output/resume-html/033-RileyBeenders-Product_Owner-Cover_Letter.html"
+        ],
+        "createdAt": "2026-12-17T02:41:27.157Z",
+        "reason": "agent: Letter-size print cover letter in the house Arial style shared with the resumes; not web UI"
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "files": [
+          "output/resume-html/033-RileyBeenders-Product_Owner-Cover_Letter.html"
+        ],
+        "createdAt": "2026-12-17T02:41:27.231Z",
+        "reason": "agent: Letter-size print cover letter in the house Arial style shared with the resumes; not web UI"
       }
     ]
   }
