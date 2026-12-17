@@ -1,0 +1,71 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "output/resume-html/033-RileyBeenders-Product_Owner-Cover_Letter.html"
+        ],
+        "createdAt": "2026-12-16T03:23:25.844Z",
+        "reason": "Print cover letter, not site UI: the 7.9pt contact line is the house header shared with the 030 letter and the resumes. Decided by Claude, not user-confirmed."
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.412Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.496Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.576Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.655Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.747Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      },
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "output/resume-html/034-RileyBeenders-Principal_Controls_Engineer.html"
+        ],
+        "createdAt": "2026-12-17T02:23:57.827Z",
+        "reason": "agent: Letter-size print resume reusing the regular layout of ResumeBuilder/main-resume/main-resume.html, which the user asked for; not web UI"
+      }
+    ]
+  }
+}
