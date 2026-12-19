@@ -10,7 +10,7 @@
        Pages 1-2: the resume. Page 3: Selected Projects (forced page break).
        Maintained by the update-main-resume skill, which prints it to public/resume/ and records the
        file in manifest.json beside this file. --m scales every gap. */
-    :root { --m: 1; }
+    :root { --m: 0.8; }
     @page { size: Letter portrait; margin: 0.46in 0.50in 0.42in; }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; background: #ffffff; }
@@ -113,16 +113,15 @@
   <main>
     <section>
       <h2>Professional Summary</h2>
-      <p class="summary">Electromechanical and controls engineer who owns industrial machines end to end, from control system architecture, electrical design, firmware, and software through acceptance testing and field support. Working in manufacturing since May 2020, advancing from the assembly floor to leading research and development.</p>
+      <p class="summary">Electromechanical and controls engineer who owns industrial machines end to end, from control architecture, electrical design, firmware, and software through acceptance testing and field support. Working in manufacturing since May 2020, advancing from the assembly floor to leading research and development.</p>
     </section>
 
     <section>
       <h2>Core Expertise</h2>
-      <p class="skill-line"><strong>Motion Control &amp; Automation:</strong> Fail-safe braked servo, stepper, and linear-motor motion axes; multi-board CAN-bus control architectures; Modbus TCP data acquisition; Allen-Bradley (Rockwell) PLCs; sensor and I/O integration; firmware tuning and calibration; control-system performance monitoring, data logging, and process analysis</p>
-      <p class="skill-line"><strong>Electrical &amp; Mechanical Design:</strong> Electrical layout and schematic design to IEEE conventions in AutoCAD Electrical, Altium, KiCad, and Visio; wiring harnesses, interconnects, and cut-panel design; 120/240 VAC machine power; SolidWorks, Autodesk Inventor, Siemens NX, CATIA, Fusion 360; GD&amp;T; design for manufacturing and assembly (DFM/DFA); fixture and tooling design</p>
-      <p class="skill-line"><strong>Software:</strong> Python (asyncio, Starlette, SQLite, Server-Sent Events); LabVIEW; MATLAB, Simulink, and Simscape; TypeScript and JavaScript (Electron, Node.js, Next.js, React); PowerShell; Git and GitHub; Azure DevOps administration; Azure Pipelines CI/CD; self-hosted build agents; branch policies and build validation</p>
-      <p class="skill-line"><strong>Infrastructure &amp; Systems:</strong> Raspberry Pi and Arduino; Linux (Debian) and Windows administration; Docker, Kubernetes, and Proxmox; UniFi networks with VLAN segmentation, DHCP, and DNS; Business Central ERP; BOM and unit-cost control</p>
-      <p class="skill-line"><strong>Safety, Reliability &amp; Leadership:</strong> Risk and hazard analysis and mitigation to EU and U.S. machinery standards; product safety and regulatory compliance; prototype validation and acceptance testing; field troubleshooting and after-sales support; technical writing and engineering documentation; presenting to executive leadership; hiring and technical interviews; vendor communication and cost negotiation; Lean Six Sigma</p>
+      <p class="skill-line"><strong>Controls &amp; Automation:</strong> Allen-Bradley and Siemens PLCs; servo, stepper, and linear-motor motion; CAN-bus architectures; Modbus TCP; SCADA and data acquisition; IIoT and edge computing; sensor and I/O integration</p>
+      <p class="skill-line"><strong>Digital Manufacturing:</strong> Digital manufacturing and MES; traceability and performance dashboards; ERP integration (Business Central); OT network architecture; BOM and unit-cost control; Lean Six Sigma</p>
+      <p class="skill-line"><strong>Design &amp; Engineering:</strong> Electrical layout and schematics (AutoCAD Electrical, Altium, KiCad); wiring harnesses; SolidWorks, Inventor, Siemens NX, CATIA, Fusion 360; GD&amp;T; DFM/DFA; fixture and tooling design; EU and U.S. machinery risk analysis</p>
+      <p class="skill-line"><strong>Software &amp; Infrastructure:</strong> Python, LabVIEW, MATLAB and Simulink, TypeScript and JavaScript; Git, Azure DevOps, and CI/CD; Linux and Windows administration; Docker, Kubernetes, and Proxmox; UniFi VLAN networks; Raspberry Pi</p>
     </section>
 
     <section>
@@ -133,19 +132,13 @@
           <div class="dates">January 2025 - Present</div>
         </div>
         <p class="role-line"><span>Lead, Research &amp; Development Engineer</span></p>
-        <p class="context">Proteor acquired Filament Innovations in January 2025. The CTO role expanded under the Lead, Research and Development Engineer role.</p>
         <ul>
-          <li>Led the design and development of ICARUS-Lite, a compact industrial machine for prosthetic and orthotic production, owning its mechanical, electrical, and software design, including custom AC heaters and a 120/240 VAC electrical system drawn to IEEE schematic conventions; cut assembly time by 80% compared to the previous design.</li>
-          <li>Completed the design changes supporting conformity with the 2006/42/EC Machinery Directive; ICARUS-Lite and ICARUS-Pro are now in CE testing.</li>
-          <li>Owned ICARUS-Lite and ICARUS-Pro through commercialization, and remain the top point of contact for customer support on both machines, resolving the issues that go beyond what the support team can answer.</li>
-          <li>Standardized POSEIDON and ICARUS on one linear-motor architecture with swappable mounts, replacing servo-driven ballscrews, which limited travel speed on the larger printers, to raise travel-move speed to roughly 6.7 times, cut product-to-product architectural complexity, and simplify service; validated 4-micron precision at 4 m/s with a 30 kg moving mass.</li>
-          <li>Built ExtrusionStudio, the plant's measurement and labeling system for its extrusion lines (see page 3).</li>
-          <li>Performed risk analysis and mitigations to EU and U.S. standards across ProteorPrint hardware and cloud products.</li>
-          <li>Connected every machine to the cloud for updates, more personalized customer support, and remote monitoring, viewing, and assistance off the local network, implementing and building the connection myself; integrated ProteorPrint OS with an external software partner (SimplyPrint) for live video, machine-vision failure detection with AI-assisted alerts, and material, waste, and outcome metrics.</li>
-          <li>Moved all engineering project source control, builds, and deployments to Azure DevOps in one day, with a self-hosted agent pool on the local server. Built the first CI/CD pipeline with branch policies and build validation, so every change to main is built and checked before merge and server updates run from the pipeline instead of by hand.</li>
-          <li>Estimate and track the budget of every engineering project, build its BOMs, and maintain each product's unit cost; present project status, constraints, and budgets at Proteor's monthly USA review with leadership from its global locations.</li>
-          <li>Managed the Coplay location's Business Central ERP implementation in five weeks: two weeks evaluating the software, then three migrating more than 2,000 items and 150+ products into the live system, reconciling inventory counts on the floor, and syncing SKUs with Proteor's global locations.</li>
-          <li>Act as Hiring Manager for engineering roles, conducting technical interviews and owning final hiring decisions.</li>
+          <li>Led the design and development of ICARUS-Lite, a compact industrial machine for prosthetic and orthotic production, owning its mechanical, electrical, and software design and cutting assembly time by 80% compared to the previous design. Owned it and ICARUS-Pro through commercialization and CE testing, and remain the top point of contact for customer support on both.</li>
+          <li>Standardized POSEIDON and ICARUS on one linear-motor architecture with swappable mounts, raising travel-move speed to roughly 6.7 times and validating 4-micron precision at 4 m/s with a 30 kg moving mass.</li>
+          <li>Built ExtrusionStudio, a Python data acquisition and supervisory system live on all three extrusion lines: it reads each line's laser gauge over Modbus TCP at 20 Hz, alarms on tolerance bands, ties every reading to the spool being wound, and integrates with Business Central.</li>
+          <li>Developing a digital twin of the products we build, served to technicians in a web browser over the plant LAN, showing every component and step of a part and walking wiring wire by wire with each connection, gauge, length, and color.</li>
+          <li>Connected every machine to the cloud for updates, remote monitoring, and customer support, and moved all engineering source control, builds, and deployments to Azure DevOps in one day with a CI/CD pipeline that checks every change before merge.</li>
+          <li>Managed the Coplay location's Business Central ERP implementation in five weeks, migrating more than 2,000 items and 150+ products; track every project's budget, BOMs, and unit cost, and act as Hiring Manager for engineering roles.</li>
         </ul>
       </article>
 
@@ -156,46 +149,20 @@
         </div>
         <p class="role-line sub"><span>Chief Technology Officer</span><span class="dates">January 2023 - January 2025</span></p>
         <ul>
-          <li>Oversaw the product-development pipeline, internal IT infrastructure, and technology strategy while retaining hands-on responsibility for mechanical, electrical, firmware, and software systems.</li>
-          <li>Led the design and launch of Gen3 POSEIDON, combining a 1 m³ build volume, filament-and-pellet dual extrusion, industrial-servo XY motion, and a custom gantry.</li>
-          <li>Researched the high-speed linear motors later adopted across the product line, reaching 3 m/s with 5-micron accuracy in research testing, and conducted early 6-axis robotic non-planar printing research.</li>
-          <li>Replaced a consumer mesh network that assigned duplicate IP addresses to production machines with a centrally managed UniFi network segmented by VLAN, reducing IP conflicts and network downtime.</li>
-          <li>Replaced separate manual workflows with a self-developed ERP/CRM that tracked orders, inventory, tasks, projects, and customer interactions in one system, generated BOMs dynamically, and linked design data to purchasing; designed and hosted it on a redundant Kubernetes cluster.</li>
+          <li>Oversaw product development, IT infrastructure, and technology strategy while staying hands-on; led the Gen3 POSEIDON and built a self-developed ERP/CRM on a redundant Kubernetes cluster linking orders, inventory, and BOMs to purchasing.</li>
         </ul>
-        <p class="role-line sub"><span>Lead Electro-Mechanical Engineer</span><span class="dates">June 2022 - January 2023</span></p>
+        <p class="role-line sub"><span>Lead Electro-Mechanical Engineer, Industrial Engineer, Engineering Technician</span><span class="dates">May 2020 - January 2023</span></p>
         <ul>
-          <li>Integrated a multi-board CAN-bus control architecture that simplified wiring and debugging on larger, modular machines.</li>
-          <li>Removed a manufacturing bottleneck with independently testable electronics enclosures that installed in minutes, coordinating custom harnesses, cut panels, and hardware improvements with vendors.</li>
-          <li>Improved thermal and acoustic performance through enclosure redesign and component placement, including custom tooling with local fabricators for large-radius aluminum-panel bends.</li>
-        </ul>
-        <p class="role-line sub"><span>Industrial Engineer</span><span class="dates">April 2021 - June 2022</span></p>
-        <ul>
-          <li>Developed next-generation ICARUS and POSEIDON models with higher-performance components and expanded motion safety through NEMA 34 motors, planetary gearboxes, and power-failure brakes.</li>
-          <li>Designed THE KRAKEN, a 1 x 2 x 1.5 m hybrid pellet-and-filament gantry machine for a client producing the world's largest 3D-printed statue, and managed CAD, BOM, sourcing, fabrication, assembly, firmware tuning, support, and operator training.</li>
-          <li>Designed and released Kratos, a machine engineered to print high-strength above-knee and below-knee prosthetic sockets.</li>
-        </ul>
-        <p class="role-line sub"><span>Engineering Technician</span><span class="dates">May 2020 - April 2021</span></p>
-        <ul>
-          <li>Diagnosed mechanical and electrical problems during assembly and operation, improving early product reliability.</li>
-          <li>Tuned, calibrated, and optimized machine parameters while documenting design limitations and improvement opportunities.</li>
-        </ul>
-      </article>
-      <article class="job prior-job">
-        <div class="job-head">
-          <div><span class="company">Blue Mountain Ski Resort</span> <span class="location">| Palmerton, PA</span></div>
-          <div class="dates">November 2019 - January 2021</div>
-        </div>
-        <p class="role-line"><span>Ski Lift Operator</span></p>
-        <ul>
-          <li>Performed motor and control safety checks on passenger ski lifts, supported the maintenance team during lift breakdowns, and operated the lifts for thousands of guests.</li>
+          <li>Integrated a multi-board CAN-bus control architecture, developed next-generation ICARUS and POSEIDON models with NEMA 34 motors and power-failure brakes, and designed THE KRAKEN, a 1 x 2 x 1.5 m gantry machine, and the Kratos prosthetic-socket machine.</li>
+          <li>Started on the assembly floor diagnosing, tuning, and calibrating machines.</li>
         </ul>
       </article>
     </section>
 
     <section>
-      <h2>Additional Relevant Experience</h2>
-      <p class="compact-role"><strong>Northampton Area School District - Computer / Network Technician</strong> <span class="dates">| June 2016 - August 2019</span> | Built network infrastructure and deployed more than 750 wireless access points across six school buildings; accelerated deployment of more than 2,500 Chromebooks with an Arduino-based tool that automated setup-data entry, and coordinated final device distribution with school administrators.</p>
-      <p class="compact-role"><strong>RJB.Engineering - Owner &amp; Engineering Consultant</strong> <span class="dates">| 2015 - Present</span> | Deliver project-based engineering support for automotive clients and operate a small online store for printer heat inserts and accessories.</p>
+      <h2>Additional Experience</h2>
+      <p class="compact-role"><strong>RJB.Engineering - Owner &amp; Engineering Consultant</strong> <span class="dates">| 2015 - Present</span> | Project-based engineering support for automotive clients.</p>
+      <p class="compact-role"><strong>Northampton Area School District - Computer / Network Technician</strong> <span class="dates">| June 2016 - August 2019</span> | Deployed more than 750 wireless access points across six school buildings and automated Chromebook setup for more than 2,500 devices.</p>
     </section>
 
     <section class="keep">
@@ -204,72 +171,7 @@
         <p><strong>Penn State University</strong> | B.S., Electromechanical Engineering</p>
         <p class="dates">December 2024</p>
       </div>
-      <ul class="cert-list">
-        <li><span>MathWorks Onramps: MATLAB, Simulink, Simscape, Machine Learning</span><span class="dates">2026</span></li>
-        <li><span>Lean Six Sigma Yellow Belt, Educate 360</span><span class="dates">2025</span></li>
-        <li><span>Lean Six Sigma White Belt, Educate 360</span><span class="dates">2025</span></li>
-        <li><span>Certificate in Engineering Design and Tools, Penn State University</span><span class="dates">2023</span></li>
-        <li><span>Mechanical Engineering Certificate, Lafayette College</span><span class="dates">2019</span></li>
-      </ul>
-    </section>
-
-    <section class="page-break">
-      <h2>Selected Projects</h2>
-
-      <article class="project">
-        <div class="head">
-          <div class="job-head">
-            <div><span class="company">ExtrusionStudio</span> <span class="location">| Plant-wide measurement and production system, Proteor Printing Solutions</span></div>
-            <div class="dates">September 2025 - Present</div>
-          </div>
-          <p class="role-line"><span class="stack">Python, asyncio, Modbus TCP, Starlette, SQLite, Server-Sent Events, Raspberry Pi, Debian, LabVIEW, thermal label printing</span></p>
-        </div>
-        <ul>
-          <li>Problem: three extrusion lines each had a tri-axial laser gauge, but a spool's diameter was recorded only by hand; as production sped up, the plant needed every reading captured, judged against tolerance, and visible to operators, the packing bench, and management at once.</li>
-          <li>Proved the Modbus TCP communication and register decoding with a LabVIEW proof of concept, then rebuilt the program from scratch in Python as one service: one asyncio poller and one Modbus session per line, a hub that keeps the ring buffer and statistics, and Server-Sent Events to every browser. It reads every line concurrently at 20 Hz, so a powered-down line never stalls the others. The poll rate is set per line because the right value depends on the PLC's response time.</li>
-          <li>Gave each audience its own panel in its own process, with only Admin Settings allowed to talk to the gauges: live strip charts with tolerance-band alarms and out-of-spec timers for operators, an approve / inspect / reject workflow with spool, box, and master case labels on a thermal printer for the packing bench, and a statistics view for management. Each frame carries min, max, and last per channel, so a spike between frames still shows on the chart.</li>
-          <li>Added a calibration phase that times the filament from the laser to the spool and delays logging by that offset, so every reading is tied to the spool it is physically wound on. Each spool is logged to its own CSV and a SQLite run table and gets a serial, a QR label, and an HTML certificate on approval, so the packing bench decides spools against the gauge's figures instead of by eye.</li>
-          <li>Deployed Raspberry Pi kiosks (projector, a touch screen per line, packing bench, statistics TV) on a floor with no internet, served by a headless Debian server. They boot straight to their page, check in every 30 seconds, and are updated, configured, and switched on and off with the work hours from one settings panel. A hand-written Modbus simulator that shares no code with the client keeps a test from hiding the same bug twice.</li>
-        </ul>
-      </article>
-
-      <article class="project small">
-        <div class="head">
-          <div class="job-head">
-            <div><span class="company">BulkSSH</span> <span class="location">| Windows desktop app for many SSH devices at once (TypeScript, Electron, Node.js)</span></div>
-            <div class="dates">October 2026</div>
-          </div>
-        </div>
-        <ul>
-          <li>Built to speed up testing the ExtrusionStudio kiosk fleet, where every change to the Pi image had to be tried on every Pi one SSH window at a time. Opens many devices in a grid of live terminals, mirrors keystrokes to every ticked device, and broadcasts a command with each device's output and exit code; risky commands such as reboot need confirming before they reach several devices, host keys are never accepted silently, and dropped connections reconnect by themselves. Released as an installer and a portable executable at <a href="https://github.com/RileyBeenders/BulkSSH">github.com/RileyBeenders/BulkSSH</a>.</li>
-        </ul>
-      </article>
-
-      <article class="project">
-        <div class="head">
-          <div class="job-head">
-            <div><span class="company">RileyBeenders.com</span> <span class="location">| Resume-shaped portfolio and the AI agent workbench that maintains it</span></div>
-            <div class="dates">June 2026 - Present</div>
-          </div>
-          <p class="role-line"><span class="stack">Next.js 16, React 19, TypeScript, framer-motion, Vercel, Claude Code, GitHub Actions, Obsidian, Playwright | <a href="https://rileybeenders.com">rileybeenders.com</a> | <a href="https://github.com/RileyBeenders/rileybeenders.com">github.com/RileyBeenders/rileybeenders.com</a></span></p>
-        </div>
-        <ul>
-          <li>Problem: a PDF resume flattens every project into two lines. Built a data-driven site that reads like the resume at rest and opens into the evidence behind each line. Resume data lives in focused JSON files that the site renders, the PDFs are generated from, and a local schema-driven Studio edits, so every claim traces to real work, content edits never touch code, and the design system (paper, ink, hairline rules, switchable palettes and dark mode) stays separate from the content.</li>
-          <li>Organized 33 repository agent skills in the Anthropic Agent Skills layout, so Claude Code or any coding agent follows the same plain-markdown procedures: a resume chain that generates, reviews, and fixes a job-targeted PDF from a posting and the site's data, a vault-sync procedure that keeps a 56-note Obsidian vault matching the code, and a GitHub Actions workflow that launches Claude Code after every push to refresh the site's stats and timeline. The site deploys continuously to Vercel, and a job-application tracker records every application and the resume it used.</li>
-        </ul>
-      </article>
-
-      <article class="project small">
-        <div class="head">
-          <div class="job-head">
-            <div><span class="company">RB's Auto App Updater</span> <span class="location">| One-shortcut Windows application updater (PowerShell, WinGet)</span></div>
-            <div class="dates">September 2026</div>
-          </div>
-        </div>
-        <ul>
-          <li>A one-line install from <a href="https://rileybeenders.com/AutoWinUpdater">rileybeenders.com/AutoWinUpdater</a> puts an App Auto Updater shortcut on the desktop; it lists every WinGet upgrade, confirms once, and upgrades each package on its own so a single failure never stops the rest. Upgrades run through an elevated scheduled task, so after the one-time setup there is no UAC prompt; WinGet exit codes are translated into plain-language statuses (security blocked, restart needed, application in use), and every launch checks a version manifest on GitHub and installs a newer script only after its SHA-256 hash matches.</li>
-        </ul>
-      </article>
+      <p class="compact-role" style="margin-top: 2.5pt">MathWorks Onramps (2026) | Lean Six Sigma Yellow and White Belts, Educate 360 (2025) | Certificate in Engineering Design and Tools, Penn State (2023) | Mechanical Engineering Certificate, Lafayette College (2019)</p>
     </section>
   </main>
 </body>

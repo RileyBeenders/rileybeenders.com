@@ -92,6 +92,42 @@
         ],
         "createdAt": "2026-12-17T02:41:27.231Z",
         "reason": "agent: Letter-size print cover letter in the house Arial style shared with the resumes; not web UI"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "ResumeBuilder/main-resume/main-resume.html"
+        ],
+        "createdAt": "2026-12-19T01:51:53.253Z",
+        "reason": "agent: Letter-size print resume (pt sizes on paper, shared house layout, stylesheet unchanged by the 2026-12-18 one-page rebuild); not web UI. Decided by Claude, not user-confirmed."
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "ResumeBuilder/main-resume/main-resume.html"
+        ],
+        "createdAt": "2026-12-19T01:51:53.328Z",
+        "reason": "agent: Letter-size print resume (pt sizes on paper, shared house layout, stylesheet unchanged by the 2026-12-18 one-page rebuild); not web UI. Decided by Claude, not user-confirmed."
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "ResumeBuilder/main-resume/main-resume.html"
+        ],
+        "createdAt": "2026-12-19T01:51:53.401Z",
+        "reason": "agent: Letter-size print resume (pt sizes on paper, shared house layout, stylesheet unchanged by the 2026-12-18 one-page rebuild); not web UI. Decided by Claude, not user-confirmed."
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "public/resume/RileyBeenders_Resume_26352.html"
+        ],
+        "createdAt": "2026-12-19T01:51:53.474Z",
+        "reason": "agent: generated web resume from create-custom-resume-html's shared template; small mono labels and print-layer text are the template's design, not authored site UI. Decided by Claude, not user-confirmed."
       }
     ]
   }
