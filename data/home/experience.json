@@ -75,6 +75,13 @@
         ]
       },
       {
+        "text": "Developing a digital twin of the products we build, served to technicians in a web browser over the plant LAN, so they can see every component and step that goes into building a part. For wiring, it walks them wire by wire and step by step through assembly, showing each connection, wire gauge, length, and color, along with its expected use.",
+        "emphasis": [
+          "digital twin",
+          "wire by wire and step by step"
+        ]
+      },
+      {
         "text": "Moved all engineering project source control, builds, and deployments to Azure DevOps in one day, with every repository under one organization, read-only access for reviewers, and a self-hosted agent pool on the local server. Built the first CI/CD pipeline and added branch policies and build validation, so every change to main is built and checked before merge. Server updates run from the pipeline instead of by hand.",
         "emphasis": [
           "Azure DevOps in one day",

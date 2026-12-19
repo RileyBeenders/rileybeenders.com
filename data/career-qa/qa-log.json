@@ -1106,6 +1106,24 @@
       "usedIn": [
         "030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf"
       ]
+    },
+    {
+      "id": "2026-12-18-01",
+      "asked": "2026-12-18",
+      "answered": "2026-12-18",
+      "status": "answered",
+      "source": "Riley, adding ExtrusionStudio and digital twin skills to the site",
+      "topics": [
+        "ExtrusionStudio",
+        "ERP Integration",
+        "Business Central"
+      ],
+      "question": "Does ExtrusionStudio integrate with the ERP?",
+      "answer": "Yes. ExtrusionStudio has a Microsoft Dynamics 365 Business Central integration, built and run locally on the server side.",
+      "notes": "Riley: the integration was done locally with another Claude and is server-side only, so it is not in this repo or the ExtrusionStudio project entry. It backs the ERP Integration skill linked to extrusionstudio in data/home/skills.json. What data flows to or from Business Central is not yet recorded.",
+      "usedIn": [
+        "data/home/skills.json"
+      ]
     }
   ]
 }

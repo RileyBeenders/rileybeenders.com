@@ -86,10 +86,29 @@
       "FDM, FGF, MJF, and SLS Design",
       "Process Development",
       "Production Workflow Optimization",
+      "Digital Manufacturing",
+      "Manufacturing Execution Systems (MES)",
+      "Manufacturing Traceability",
+      "Manufacturing Performance Dashboards",
+      "ERP Integration",
       "Lean Manufacturing",
       "Lean Six Sigma",
       "Fixture and Tooling Design",
       "Engineering Documentation and BOM Control"
+    ],
+    "links": [
+      {
+        "skill": "Manufacturing Traceability",
+        "projectId": "extrusionstudio"
+      },
+      {
+        "skill": "Manufacturing Performance Dashboards",
+        "projectId": "extrusionstudio"
+      },
+      {
+        "skill": "ERP Integration",
+        "projectId": "extrusionstudio"
+      }
     ]
   },
   {
@@ -101,9 +120,31 @@
       "LabVIEW",
       "Automation Equipment Development",
       "Data Logging and Process Analysis",
+      "SCADA",
+      "Data Acquisition",
+      "Edge Computing",
+      "IIoT",
       "Workflow Automation",
       "Python",
       "Windows Applications"
+    ],
+    "links": [
+      {
+        "skill": "SCADA",
+        "projectId": "extrusionstudio"
+      },
+      {
+        "skill": "Data Acquisition",
+        "projectId": "extrusionstudio"
+      },
+      {
+        "skill": "Edge Computing",
+        "projectId": "extrusionstudio"
+      },
+      {
+        "skill": "IIoT",
+        "projectId": "extrusionstudio"
+      }
     ]
   },
   {
@@ -125,6 +166,7 @@
       "Network Monitoring and Troubleshooting",
       "Wireless Network Design and Optimization",
       "IoT and Production Network Segmentation",
+      "OT Network Architecture",
       "Network Security and Access Control"
     ],
     "links": [
@@ -159,6 +201,10 @@
       {
         "skill": "IoT and Production Network Segmentation",
         "projectId": "unifi-network"
+      },
+      {
+        "skill": "OT Network Architecture",
+        "projectId": "extrusionstudio"
       }
     ]
   }
