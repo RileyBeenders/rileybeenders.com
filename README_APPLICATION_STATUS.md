@@ -12,11 +12,11 @@
 
     section 001
     Applied Jul 31                  :milestone, 2026-07-31, 0d
-    Waiting for Reply               :active, 2026-07-31, 138d
+    Waiting for Reply               :active, 2026-07-31, 140d
 
     section 002
     Applied Aug 01                  :milestone, 2026-08-01, 0d
-    Waiting for Reply               :active, 2026-08-01, 137d
+    Waiting for Reply               :active, 2026-08-01, 139d
 
     section 003
     Applied Aug 01                  :milestone, 2026-08-01, 0d
@@ -35,7 +35,7 @@
 
     section 005
     Applied Aug 01                  :milestone, 2026-08-01, 0d
-    Waiting for Reply               :active, 2026-08-01, 137d
+    Waiting for Reply               :active, 2026-08-01, 139d
 
     section 006
     Applied Aug 01                  :milestone, 2026-08-01, 0d
@@ -53,19 +53,19 @@
 
     section 009
     Applied Aug 08                  :milestone, 2026-08-08, 0d
-    Waiting for Reply               :active, 2026-08-08, 130d
+    Waiting for Reply               :active, 2026-08-08, 132d
 
     section 010
     Applied Aug 08                  :milestone, 2026-08-08, 0d
-    Waiting for Reply               :active, 2026-08-08, 130d
+    Waiting for Reply               :active, 2026-08-08, 132d
 
     section 011
     Applied Aug 08                  :milestone, 2026-08-08, 0d
-    Waiting for Reply               :active, 2026-08-08, 130d
+    Waiting for Reply               :active, 2026-08-08, 132d
 
     section 012
     Applied Aug 08                  :milestone, 2026-08-08, 0d
-    Waiting for Reply               :active, 2026-08-08, 130d
+    Waiting for Reply               :active, 2026-08-08, 132d
 
     section 013
     Applied Aug 14                  :milestone, 2026-08-14, 0d
@@ -115,7 +115,7 @@
     section 022
     Resume Ready Oct 20             :milestone, 2026-10-20, 0d
     Applied Nov 07                  :milestone, 2026-11-07, 0d
-    Waiting for Reply               :active, 2026-11-07, 39d
+    Waiting for Reply               :active, 2026-11-07, 41d
 
     section 023
     Applied Oct 20                  :milestone, 2026-10-20, 0d
@@ -124,11 +124,11 @@
 
     section 024
     Applied Nov 07                  :milestone, 2026-11-07, 0d
-    Waiting for Reply               :active, 2026-11-07, 39d
+    Waiting for Reply               :active, 2026-11-07, 41d
 
     section 025
     Applied Nov 07                  :milestone, 2026-11-07, 0d
-    Waiting for Reply               :active, 2026-11-07, 39d
+    Waiting for Reply               :active, 2026-11-07, 41d
 
     section 026
     Applied Nov 07                  :milestone, 2026-11-07, 0d
@@ -137,23 +137,35 @@
 
     section 027
     Applied Nov 07                  :milestone, 2026-11-07, 0d
-    Waiting for Reply               :active, 2026-11-07, 39d
+    Waiting for Reply               :active, 2026-11-07, 41d
 
     section 028
     Applied Nov 15                  :milestone, 2026-11-15, 0d
-    Waiting for Reply               :active, 2026-11-15, 31d
+    Waiting for Reply               :active, 2026-11-15, 33d
 
     section 029
     Applied Dec 04                  :milestone, 2026-12-04, 0d
-    Waiting for Reply               :active, 2026-12-04, 12d
+    Waiting for Reply               :active, 2026-12-04, 14d
 
     section 030
     Applied Dec 06                  :milestone, 2026-12-06, 0d
-    Waiting for Reply               :active, 2026-12-06, 10d
+    Waiting for Reply               :active, 2026-12-06, 12d
 
     section 034
     Applied Dec 16                  :milestone, 2026-12-16, 0d
-    Waiting for Reply               :active, 2026-12-16, 1d
+    Waiting for Reply               :active, 2026-12-16, 2d
+
+    section 035
+    Applied Dec 18                  :milestone, 2026-12-18, 0d
+    Waiting for Reply               :active, 2026-12-18, 1d
+
+    section 036
+    Applied Dec 18                  :milestone, 2026-12-18, 0d
+    Waiting for Reply               :active, 2026-12-18, 1d
+
+    section 037
+    Applied Dec 18                  :milestone, 2026-12-18, 0d
+    Waiting for Reply               :active, 2026-12-18, 1d
 ```
 
 **Status Key**
@@ -195,6 +207,9 @@
 | 029 | [Technical Program Manager](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/029_Technical%20Program%20Manager%20in%20New%20York%2C%20New%20York%2C%20United%20States%20of%20America%20with%20The%20Walt%20Disney%20Company%20_%20Disney%20Careers.pdf) | The Walt Disney Company (Corporate) | New York, NY | December 04, 2026 | [Tailored Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/029-RileyBeenders-Technical_Program_Manager.pdf) | 🟢 | 10162257 |
 | 030 | [Senior Advanced Manufacturing Manager](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/030_Senior%20Advanced%20Manufacturing%20Manager%20_%20Formlabs.pdf) | Formlabs | Somerville, MA | December 06, 2026 | [Tailored Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/030-RileyBeenders-Senior_Advanced_Manufacturing_Manager.pdf) | 🟢 | 8444803 |
 | 034 | [Principal Controls Engineer - Design Assurance](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/034_Principal%20Controls%20Engineer-Design%20Assurance%20in%20Lake%20Buena%20Vista%2C%20Florida%2C%20United%20States%20of%20America%20with%20Disney%20Experiences%20_%20Disney%20Careers.pdf) | Disney Experiences (Walt Disney World Resort) | Lake Buena Vista, FL | December 16, 2026 | [Tailored Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/034-RileyBeenders-Principal_Controls_Engineer.pdf) | 🟢 | 10166472 |
+| 035 | [Senior Manager, Manufacturing Engineering - Digital Factory](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/035_Senior%20Manager%2C%20Manufacturing%20Engineering-%20Digital%20Factory%20Manufacturing%20Engineer%20Job%20Details%20_%20L3HHCM20.pdf) | L3Harris | Remote | December 18, 2026 | [Main Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/035-RileyBeenders-Senior_Manager_Digital_Factory.pdf) | 🟢 | 46616 |
+| 036 | [Manufacturing Engineer, Hardware Build & Integration](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/036_Remote%20Manufacturing%20Engineer%2C%20Hardware%20Build%20%26%20Integration%20at%20Helion%20Energy%20_%20RemoteFront.pdf) | Helion Energy | Everett, WA | December 18, 2026 | [Main Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/036-RileyBeenders-Manufacturing_Engineer_Hardware_Build_and_Integration.pdf) | 🟢 | N/A |
+| 037 | [Global Product Manager, EMR/Interoperability](https://github.com/RileyBeenders/rileybeenders.com/blob/main/2.JobsApplliedTo/037_Global%20Product%20Manager%2C%20EMR_Interoperability.pdf) | Philips (Ambulatory & Monitoring Diagnostics) | Malvern, PA | December 18, 2026 | [Main Resume](https://github.com/RileyBeenders/rileybeenders.com/blob/main/1.ApplicationsUsed/037-RileyBeenders-Global_Product_Manager_EMR_Interoperability.pdf) | 🟢 | 593697 |
 
 ***
 
